@@ -1,7 +1,7 @@
 # Kettenreaktion
 Script zur Erstellung von Kettenreaktions-SVG und -PDF basierend auf www.opencaching.de (das Originalscript stammt von rkschlotte)
 
-<a href="https://github.com/fraggle-DE/Kettenreaktion/raw/main/pictures/Kettenreaktion%20%C3%A4ltester%20Caches%2020250925.svg" target="_blank"><img alt="Kettenreaktion mit den ältesten Logs - Stand 09.12.2026" src="https://github.com/fraggle-DE/Kettenreaktion/blob/main/pictures/Kettenreaktion%20%C3%A4ltester%20Caches%2020261209.svg"></a>
+<a href="https://github.com/fraggle-DE/Kettenreaktion/raw/main/pictures/Kettenreaktion%20%C3%A4ltester%20Caches%2020250925.svg" target="_blank"><img alt="Kettenreaktion mit den ältesten Logs - Stand 12.12.2026" src="https://github.com/fraggle-DE/Kettenreaktion/blob/main/pictures/Kettenreaktion%20%C3%A4ltester%20Caches%2020261212.svg"></a>
 <br>
 <br>
 ## Voraussetzungen
