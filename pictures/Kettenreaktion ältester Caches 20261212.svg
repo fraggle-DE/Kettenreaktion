@@ -1,0 +1,1811 @@
+<?xml version='1.0' encoding='ASCII' standalone='yes'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="4621pt" height="1442pt" viewBox="0.00 0.00 4620.50 1442.43">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 1438.4264)">
+<title>Kettenreaktionen</title>
+<polygon fill="#ffffff" stroke="transparent" points="-4,4 -4,-1438.4264 4616.5,-1438.4264 4616.5,4 -4,4"/>
+<!-- 2007 -->
+<g id="node1" class="node">
+<title>2007</title>
+<text text-anchor="middle" x="32.5" y="-1398.2264" font-family="Times,serif" font-size="24.00" fill="#000000">2007</text>
+</g>
+<!-- 2008 -->
+<g id="node3" class="node">
+<title>2008</title>
+<text text-anchor="middle" x="32.5" y="-1314.2264" font-family="Times,serif" font-size="24.00" fill="#000000">2008</text>
+</g>
+<!-- 2007&#45;&gt;2008 -->
+<g id="edge1" class="edge">
+<title>2007-&gt;2008</title>
+<path fill="none" stroke="#000000" d="M32.5,-1386.1997C32.5,-1372.11 32.5,-1352.6982 32.5,-1338.6176"/>
+</g>
+<!-- OC423D -->
+<g id="node2" class="node">
+<title>OC423D</title>
+<g id="a_node2"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC423D" xlink:title="OC423D&#10;Kettenreaktion (mic@)&#10;2007-09-19&#10;Quiz&#10;Available&#10;14 founds">
+<path fill="#2a8fd2" stroke="#000000" d="M790.6045,-1429.3977C790.6045,-1429.3977 747.3955,-1409.4551 747.3955,-1409.4551 741.9478,-1406.9408 741.9478,-1401.9121 747.3955,-1399.3977 747.3955,-1399.3977 790.6045,-1379.4551 790.6045,-1379.4551 796.0522,-1376.9408 806.9478,-1376.9408 812.3955,-1379.4551 812.3955,-1379.4551 855.6045,-1399.3977 855.6045,-1399.3977 861.0522,-1401.9121 861.0522,-1406.9408 855.6045,-1409.4551 855.6045,-1409.4551 812.3955,-1429.3977 812.3955,-1429.3977 806.9478,-1431.9121 796.0522,-1431.9121 790.6045,-1429.3977"/>
+<text text-anchor="middle" x="801.5" y="-1399.4264" font-family="Times,serif" font-size="20.00" fill="#000000">mic@</text>
+</a>
+</g>
+</g>
+<!-- OC58FF -->
+<g id="node4" class="node">
+<title>OC58FF</title>
+<g id="a_node4"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC58FF" xlink:title="OC58FF&#10;Kettenreaktion (royper)&#10;2008-04-28&#10;Traditional&#10;Archived&#10;2 founds">
+<path fill="#469b37" stroke="#ff0000" stroke-width="5" d="M401.5,-1338.4264C401.5,-1338.4264 357.5,-1338.4264 357.5,-1338.4264 351.5,-1338.4264 345.5,-1332.4264 345.5,-1326.4264 345.5,-1326.4264 345.5,-1314.4264 345.5,-1314.4264 345.5,-1308.4264 351.5,-1302.4264 357.5,-1302.4264 357.5,-1302.4264 401.5,-1302.4264 401.5,-1302.4264 407.5,-1302.4264 413.5,-1308.4264 413.5,-1314.4264 413.5,-1314.4264 413.5,-1326.4264 413.5,-1326.4264 413.5,-1332.4264 407.5,-1338.4264 401.5,-1338.4264"/>
+<text text-anchor="middle" x="379.5" y="-1315.4264" font-family="Times,serif" font-size="20.00" fill="#000000">royper</text>
+</a>
+</g>
+</g>
+<!-- OC423D&#45;&gt;OC58FF -->
+<g id="edge2" class="edge">
+<title>OC423D-&gt;OC58FF</title>
+<path fill="none" stroke="#000000" d="M748.2294,-1398.9629C676.0521,-1390.7271 543.3583,-1372.6329 423.2466,-1338.302"/>
+<polygon fill="#000000" stroke="#000000" points="424.0968,-1334.9044 413.5174,-1335.477 422.1448,-1341.6267 424.0968,-1334.9044"/>
+</g>
+<!-- OC68B4 -->
+<g id="node6" class="node">
+<title>OC68B4</title>
+<g id="a_node6"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC68B4" xlink:title="OC68B4&#10;Kettenreaktion (tarozwo)&#10;2008-09-24&#10;Traditional&#10;Archived&#10;11 founds">
+<path fill="#469b37" stroke="#ff0000" stroke-width="5" d="M891.5,-1338.4264C891.5,-1338.4264 835.5,-1338.4264 835.5,-1338.4264 829.5,-1338.4264 823.5,-1332.4264 823.5,-1326.4264 823.5,-1326.4264 823.5,-1314.4264 823.5,-1314.4264 823.5,-1308.4264 829.5,-1302.4264 835.5,-1302.4264 835.5,-1302.4264 891.5,-1302.4264 891.5,-1302.4264 897.5,-1302.4264 903.5,-1308.4264 903.5,-1314.4264 903.5,-1314.4264 903.5,-1326.4264 903.5,-1326.4264 903.5,-1332.4264 897.5,-1338.4264 891.5,-1338.4264"/>
+<text text-anchor="middle" x="863.5" y="-1315.4264" font-family="Times,serif" font-size="20.00" fill="#000000">tarozwo</text>
+</a>
+</g>
+</g>
+<!-- OC423D&#45;&gt;OC68B4 -->
+<g id="edge4" class="edge">
+<title>OC423D-&gt;OC68B4</title>
+<path fill="none" stroke="#000000" d="M818.1149,-1381.9159C826.1182,-1371.0727 835.7653,-1358.0025 844.1034,-1346.7056"/>
+<polygon fill="#000000" stroke="#000000" points="847.0531,-1348.603 850.1757,-1338.4788 841.4211,-1344.446 847.0531,-1348.603"/>
+</g>
+<!-- OC311A -->
+<g id="node9" class="node">
+<title>OC311A</title>
+<g id="a_node9"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC311A" xlink:title="OC311A&#10;Kettenreaktion (geocach.ingo)&#10;2009-10-04&#10;Quiz&#10;Archived&#10;2 founds">
+<path fill="#2a8fd2" stroke="#ff0000" stroke-width="5" d="M1195.5,-1266.4264C1195.5,-1266.4264 1097.5,-1266.4264 1097.5,-1266.4264 1091.5,-1266.4264 1085.5,-1260.4264 1085.5,-1254.4264 1085.5,-1254.4264 1085.5,-1242.4264 1085.5,-1242.4264 1085.5,-1236.4264 1091.5,-1230.4264 1097.5,-1230.4264 1097.5,-1230.4264 1195.5,-1230.4264 1195.5,-1230.4264 1201.5,-1230.4264 1207.5,-1236.4264 1207.5,-1242.4264 1207.5,-1242.4264 1207.5,-1254.4264 1207.5,-1254.4264 1207.5,-1260.4264 1201.5,-1266.4264 1195.5,-1266.4264"/>
+<text text-anchor="middle" x="1146.5" y="-1243.4264" font-family="Times,serif" font-size="20.00" fill="#000000">geocach.ingo</text>
+</a>
+</g>
+</g>
+<!-- OC423D&#45;&gt;OC311A -->
+<g id="edge7" class="edge">
+<title>OC423D-&gt;OC311A</title>
+<path fill="none" stroke="#000000" d="M834.5801,-1389.4685C895.5919,-1361.8805 1026.105,-1302.8659 1097.4474,-1270.6067"/>
+<polygon fill="#000000" stroke="#000000" points="1099.0175,-1273.738 1106.6873,-1266.4287 1096.1334,-1267.3597 1099.0175,-1273.738"/>
+</g>
+<!-- OC899F -->
+<g id="node11" class="node">
+<title>OC899F</title>
+<g id="a_node11"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC899F" xlink:title="OC899F&#10;Kettenreaktion (Hoppelhaeschen)&#10;2009-07-13&#10;Quiz&#10;Archived&#10;11 founds">
+<path fill="#2a8fd2" stroke="#ff0000" stroke-width="5" d="M1365,-1266.4264C1365,-1266.4264 1242,-1266.4264 1242,-1266.4264 1236,-1266.4264 1230,-1260.4264 1230,-1254.4264 1230,-1254.4264 1230,-1242.4264 1230,-1242.4264 1230,-1236.4264 1236,-1230.4264 1242,-1230.4264 1242,-1230.4264 1365,-1230.4264 1365,-1230.4264 1371,-1230.4264 1377,-1236.4264 1377,-1242.4264 1377,-1242.4264 1377,-1254.4264 1377,-1254.4264 1377,-1260.4264 1371,-1266.4264 1365,-1266.4264"/>
+<text text-anchor="middle" x="1303.5" y="-1243.4264" font-family="Times,serif" font-size="20.00" fill="#000000">Hoppelhaeschen</text>
+</a>
+</g>
+</g>
+<!-- OC423D&#45;&gt;OC899F -->
+<g id="edge9" class="edge">
+<title>OC423D-&gt;OC899F</title>
+<path fill="none" stroke="#000000" d="M840.4734,-1392.3152C925.5855,-1365.866 1128.9713,-1302.6624 1235.615,-1269.5221"/>
+<polygon fill="#000000" stroke="#000000" points="1236.8026,-1272.8183 1245.3134,-1266.5083 1234.7252,-1266.1336 1236.8026,-1272.8183"/>
+</g>
+<!-- OC9445 -->
+<g id="node13" class="node">
+<title>OC9445</title>
+<g id="a_node13"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC9445" xlink:title="OC9445&#10;Kettenreaktion ( Traumhexe )&#10;2009-10-11&#10;Quiz&#10;Archived&#10;0 founds">
+<path fill="#2a8fd2" stroke="#ff0000" stroke-width="5" d="M724,-1266.4264C724,-1266.4264 641,-1266.4264 641,-1266.4264 635,-1266.4264 629,-1260.4264 629,-1254.4264 629,-1254.4264 629,-1242.4264 629,-1242.4264 629,-1236.4264 635,-1230.4264 641,-1230.4264 641,-1230.4264 724,-1230.4264 724,-1230.4264 730,-1230.4264 736,-1236.4264 736,-1242.4264 736,-1242.4264 736,-1254.4264 736,-1254.4264 736,-1260.4264 730,-1266.4264 724,-1266.4264"/>
+<text text-anchor="middle" x="682.5" y="-1243.4264" font-family="Times,serif" font-size="20.00" fill="#000000">Traumhexe</text>
+</a>
+</g>
+</g>
+<!-- OC423D&#45;&gt;OC9445 -->
+<g id="edge11" class="edge">
+<title>OC423D-&gt;OC9445</title>
+<path fill="none" stroke="#000000" d="M784.2068,-1382.1712C774.3045,-1369.3966 761.6657,-1353.0392 750.5,-1338.4264 734.2533,-1317.1641 715.9774,-1292.9591 702.467,-1275.0103"/>
+<polygon fill="#000000" stroke="#000000" points="705.0557,-1272.6293 696.2473,-1266.7419 699.4617,-1276.8374 705.0557,-1272.6293"/>
+</g>
+<!-- OC131AB -->
+<g id="node30" class="node">
+<title>OC131AB</title>
+<g id="a_node30"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC131AB" xlink:title="OC131AB&#10;Kettenreaktion (Rongkong Coma)&#10;2016-07-31&#10;Traditional&#10;Available&#10;11 founds">
+<path fill="#469b37" stroke="#000000" d="M822.5,-762.4264C822.5,-762.4264 694.5,-762.4264 694.5,-762.4264 688.5,-762.4264 682.5,-756.4264 682.5,-750.4264 682.5,-750.4264 682.5,-738.4264 682.5,-738.4264 682.5,-732.4264 688.5,-726.4264 694.5,-726.4264 694.5,-726.4264 822.5,-726.4264 822.5,-726.4264 828.5,-726.4264 834.5,-732.4264 834.5,-738.4264 834.5,-738.4264 834.5,-750.4264 834.5,-750.4264 834.5,-756.4264 828.5,-762.4264 822.5,-762.4264"/>
+<text text-anchor="middle" x="758.5" y="-739.4264" font-family="Times,serif" font-size="20.00" fill="#000000">Rongkong Coma</text>
+</a>
+</g>
+</g>
+<!-- OC423D&#45;&gt;OC131AB -->
+<g id="edge28" class="edge">
+<title>OC423D-&gt;OC131AB</title>
+<path fill="none" stroke="#000000" d="M791.5847,-1378.92C780.6248,-1348.3851 764.5,-1295.467 764.5,-1248.4264 764.5,-1248.4264 764.5,-1248.4264 764.5,-888.4264 764.5,-848.2676 762.1417,-801.8636 760.3821,-772.8295"/>
+<polygon fill="#000000" stroke="#000000" points="763.8599,-772.364 759.7432,-762.6017 756.8736,-772.8005 763.8599,-772.364"/>
+</g>
+<!-- 2009 -->
+<g id="node8" class="node">
+<title>2009</title>
+<text text-anchor="middle" x="32.5" y="-1242.2264" font-family="Times,serif" font-size="24.00" fill="#000000">2009</text>
+</g>
+<!-- 2008&#45;&gt;2009 -->
+<g id="edge6" class="edge">
+<title>2008-&gt;2009</title>
+<path fill="none" stroke="#000000" d="M32.5,-1302.2578C32.5,-1291.4264 32.5,-1277.714 32.5,-1266.8397"/>
+</g>
+<!-- OC5A31 -->
+<g id="node5" class="node">
+<title>OC5A31</title>
+<g id="a_node5"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC5A31" xlink:title="OC5A31&#10;Kettenreaktion (Grimpel)&#10;2008-05-21&#10;Traditional&#10;Archived&#10;7 founds">
+<path fill="#469b37" stroke="#ff0000" stroke-width="5" d="M503,-1338.4264C503,-1338.4264 444,-1338.4264 444,-1338.4264 438,-1338.4264 432,-1332.4264 432,-1326.4264 432,-1326.4264 432,-1314.4264 432,-1314.4264 432,-1308.4264 438,-1302.4264 444,-1302.4264 444,-1302.4264 503,-1302.4264 503,-1302.4264 509,-1302.4264 515,-1308.4264 515,-1314.4264 515,-1314.4264 515,-1326.4264 515,-1326.4264 515,-1332.4264 509,-1338.4264 503,-1338.4264"/>
+<text text-anchor="middle" x="473.5" y="-1315.4264" font-family="Times,serif" font-size="20.00" fill="#000000">Grimpel</text>
+</a>
+</g>
+</g>
+<!-- OC58FF&#45;&gt;OC5A31 -->
+<g id="edge3" class="edge">
+<title>OC58FF-&gt;OC5A31</title>
+<path fill="none" stroke="#000000" d="M413.6484,-1320.4264C416.3079,-1320.4264 418.9673,-1320.4264 421.6267,-1320.4264"/>
+<polygon fill="#000000" stroke="#000000" points="421.8845,-1323.9265 431.8845,-1320.4264 421.8844,-1316.9265 421.8845,-1323.9265"/>
+</g>
+<!-- OC16AC8 -->
+<g id="node52" class="node">
+<title>OC16AC8</title>
+<g id="a_node52"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC16AC8" xlink:title="OC16AC8&#10;Safari: Kettenreaktion (mic@)&#10;2021-04-19&#10;Virtual&#10;Available&#10;4 founds">
+<ellipse fill="#ec66cd" stroke="#000000" cx="128.5" cy="-381.2132" rx="45.9239" ry="21.4286"/>
+<text text-anchor="middle" x="128.5" y="-376.2132" font-family="Times,serif" font-size="20.00" fill="#000000">mic@</text>
+</a>
+</g>
+</g>
+<!-- OC58FF&#45;&gt;OC16AC8 -->
+<g id="edge49" class="edge">
+<title>OC58FF-&gt;OC16AC8</title>
+<path fill="none" stroke="#000000" d="M345.4968,-1303.9831C304.346,-1281.4252 240.5,-1236.7124 240.5,-1176.4264 240.5,-1176.4264 240.5,-1176.4264 240.5,-528.4264 240.5,-476.3219 195.5109,-431.1301 162.5599,-405.0183"/>
+<polygon fill="#000000" stroke="#000000" points="164.5363,-402.1229 154.4766,-398.7983 160.2673,-407.6706 164.5363,-402.1229"/>
+</g>
+<!-- OC17EFF -->
+<g id="node82" class="node">
+<title>OC17EFF</title>
+<g id="a_node82"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17EFF" xlink:title="OC17EFF&#10;Kettenreaktion (mic@)&#10;2024-04-14&#10;Webcam&#10;Available&#10;1 found">
+<path fill="#a160d0" stroke="#000000" d="M411,-180C411,-180 370,-180 370,-180 364,-180 358,-174 358,-168 358,-168 358,-156 358,-156 358,-150 364,-144 370,-144 370,-144 411,-144 411,-144 417,-144 423,-150 423,-156 423,-156 423,-168 423,-168 423,-174 417,-180 411,-180"/>
+<text text-anchor="middle" x="390.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">mic@</text>
+</a>
+</g>
+</g>
+<!-- OC58FF&#45;&gt;OC17EFF -->
+<g id="edge78" class="edge">
+<title>OC58FF-&gt;OC17EFF</title>
+<path fill="none" stroke="#000000" d="M381.7792,-1302.275C385.0012,-1275.0019 390.5,-1221.8082 390.5,-1176.4264 390.5,-1176.4264 390.5,-1176.4264 390.5,-306 390.5,-265.876 390.5,-219.4631 390.5,-190.4177"/>
+<polygon fill="#000000" stroke="#000000" points="394.0001,-190.1853 390.5,-180.1854 387.0001,-190.1854 394.0001,-190.1853"/>
+</g>
+<!-- OC6FB2 -->
+<g id="node7" class="node">
+<title>OC6FB2</title>
+<g id="a_node7"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC6FB2" xlink:title="OC6FB2&#10;Kettenreaktion (Bodo+C&#246;lli)&#10;2008-11-26&#10;Traditional&#10;Archived&#10;5 founds">
+<path fill="#469b37" stroke="#ff0000" stroke-width="5" d="M631.5,-1338.4264C631.5,-1338.4264 545.5,-1338.4264 545.5,-1338.4264 539.5,-1338.4264 533.5,-1332.4264 533.5,-1326.4264 533.5,-1326.4264 533.5,-1314.4264 533.5,-1314.4264 533.5,-1308.4264 539.5,-1302.4264 545.5,-1302.4264 545.5,-1302.4264 631.5,-1302.4264 631.5,-1302.4264 637.5,-1302.4264 643.5,-1308.4264 643.5,-1314.4264 643.5,-1314.4264 643.5,-1326.4264 643.5,-1326.4264 643.5,-1332.4264 637.5,-1338.4264 631.5,-1338.4264"/>
+<text text-anchor="middle" x="588.5" y="-1315.4264" font-family="Times,serif" font-size="20.00" fill="#000000">Bodo+C&#246;lli</text>
+</a>
+</g>
+</g>
+<!-- OC5A31&#45;&gt;OC6FB2 -->
+<g id="edge5" class="edge">
+<title>OC5A31-&gt;OC6FB2</title>
+<path fill="none" stroke="#000000" d="M515.2773,-1320.4264C517.9052,-1320.4264 520.5331,-1320.4264 523.1609,-1320.4264"/>
+<polygon fill="#000000" stroke="#000000" points="523.297,-1323.9265 533.297,-1320.4264 523.2969,-1316.9265 523.297,-1323.9265"/>
+</g>
+<!-- OC75D4 -->
+<g id="node10" class="node">
+<title>OC75D4</title>
+<g id="a_node10"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC75D4" xlink:title="OC75D4&#10;Kettenreaktion (Schrottie)&#10;2009-01-26&#10;Traditional&#10;Archived&#10;3 founds">
+<path fill="#469b37" stroke="#ff0000" stroke-width="5" d="M505.5,-1266.4264C505.5,-1266.4264 441.5,-1266.4264 441.5,-1266.4264 435.5,-1266.4264 429.5,-1260.4264 429.5,-1254.4264 429.5,-1254.4264 429.5,-1242.4264 429.5,-1242.4264 429.5,-1236.4264 435.5,-1230.4264 441.5,-1230.4264 441.5,-1230.4264 505.5,-1230.4264 505.5,-1230.4264 511.5,-1230.4264 517.5,-1236.4264 517.5,-1242.4264 517.5,-1242.4264 517.5,-1254.4264 517.5,-1254.4264 517.5,-1260.4264 511.5,-1266.4264 505.5,-1266.4264"/>
+<text text-anchor="middle" x="473.5" y="-1243.4264" font-family="Times,serif" font-size="20.00" fill="#000000">Schrottie</text>
+</a>
+</g>
+</g>
+<!-- OC5A31&#45;&gt;OC75D4 -->
+<g id="edge8" class="edge">
+<title>OC5A31-&gt;OC75D4</title>
+<path fill="none" stroke="#000000" d="M473.5,-1302.2578C473.5,-1294.5574 473.5,-1285.4008 473.5,-1276.843"/>
+<polygon fill="#000000" stroke="#000000" points="477.0001,-1276.8396 473.5,-1266.8397 470.0001,-1276.8397 477.0001,-1276.8396"/>
+</g>
+<!-- OCC8E4 -->
+<g id="node17" class="node">
+<title>OCC8E4</title>
+<g id="a_node17"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OCC8E4" xlink:title="OCC8E4&#10;Kettenreaktion (GJCaesar)&#10;2011-06-09&#10;Other&#10;Archived&#10;0 founds">
+<path fill="#30a4a8" stroke="#ff0000" stroke-width="5" d="M874,-1122.4264C874,-1122.4264 805,-1122.4264 805,-1122.4264 799,-1122.4264 793,-1116.4264 793,-1110.4264 793,-1110.4264 793,-1098.4264 793,-1098.4264 793,-1092.4264 799,-1086.4264 805,-1086.4264 805,-1086.4264 874,-1086.4264 874,-1086.4264 880,-1086.4264 886,-1092.4264 886,-1098.4264 886,-1098.4264 886,-1110.4264 886,-1110.4264 886,-1116.4264 880,-1122.4264 874,-1122.4264"/>
+<text text-anchor="middle" x="839.5" y="-1099.4264" font-family="Times,serif" font-size="20.00" fill="#000000">GJCaesar</text>
+</a>
+</g>
+</g>
+<!-- OC68B4&#45;&gt;OCC8E4 -->
+<g id="edge15" class="edge">
+<title>OC68B4-&gt;OCC8E4</title>
+<path fill="none" stroke="#000000" d="M861.4951,-1302.3819C857.3127,-1264.7408 847.6319,-1177.6131 842.625,-1132.551"/>
+<polygon fill="#000000" stroke="#000000" points="846.0991,-1132.1238 841.5161,-1122.5715 839.1419,-1132.8969 846.0991,-1132.1238"/>
+</g>
+<!-- OCCBAD -->
+<g id="node19" class="node">
+<title>OCCBAD</title>
+<g id="a_node19"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OCCBAD" xlink:title="OCCBAD&#10;Kettenreaktion (roamer_ge)&#10;2011-07-09&#10;Traditional&#10;Archived&#10;4 founds">
+<path fill="#469b37" stroke="#ff0000" stroke-width="5" d="M994.5,-1122.4264C994.5,-1122.4264 916.5,-1122.4264 916.5,-1122.4264 910.5,-1122.4264 904.5,-1116.4264 904.5,-1110.4264 904.5,-1110.4264 904.5,-1098.4264 904.5,-1098.4264 904.5,-1092.4264 910.5,-1086.4264 916.5,-1086.4264 916.5,-1086.4264 994.5,-1086.4264 994.5,-1086.4264 1000.5,-1086.4264 1006.5,-1092.4264 1006.5,-1098.4264 1006.5,-1098.4264 1006.5,-1110.4264 1006.5,-1110.4264 1006.5,-1116.4264 1000.5,-1122.4264 994.5,-1122.4264"/>
+<text text-anchor="middle" x="955.5" y="-1099.4264" font-family="Times,serif" font-size="20.00" fill="#000000">roamer_ge</text>
+</a>
+</g>
+</g>
+<!-- OC68B4&#45;&gt;OCCBAD -->
+<g id="edge17" class="edge">
+<title>OC68B4-&gt;OCCBAD</title>
+<path fill="none" stroke="#000000" d="M871.1856,-1302.3819C887.2856,-1264.582 924.6414,-1176.877 943.763,-1131.9828"/>
+<polygon fill="#000000" stroke="#000000" points="947.073,-1133.1433 947.7715,-1122.5715 940.6328,-1130.4002 947.073,-1133.1433"/>
+</g>
+<!-- OCE6EE -->
+<g id="node22" class="node">
+<title>OCE6EE</title>
+<g id="a_node22"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OCE6EE" xlink:title="OCE6EE&#10;Kettenreaktion (Deichvogt-)&#10;2012-07-04&#10;Traditional&#10;Available&#10;6 founds">
+<path fill="#469b37" stroke="#000000" d="M1073,-1050.4264C1073,-1050.4264 996,-1050.4264 996,-1050.4264 990,-1050.4264 984,-1044.4264 984,-1038.4264 984,-1038.4264 984,-1026.4264 984,-1026.4264 984,-1020.4264 990,-1014.4264 996,-1014.4264 996,-1014.4264 1073,-1014.4264 1073,-1014.4264 1079,-1014.4264 1085,-1020.4264 1085,-1026.4264 1085,-1026.4264 1085,-1038.4264 1085,-1038.4264 1085,-1044.4264 1079,-1050.4264 1073,-1050.4264"/>
+<text text-anchor="middle" x="1034.5" y="-1027.4264" font-family="Times,serif" font-size="20.00" fill="#000000">deichvogt-</text>
+</a>
+</g>
+</g>
+<!-- OC68B4&#45;&gt;OCE6EE -->
+<g id="edge20" class="edge">
+<title>OC68B4-&gt;OCE6EE</title>
+<path fill="none" stroke="#000000" d="M882.3673,-1302.1819C915.0306,-1269.432 981.8371,-1197.0941 1015.5,-1122.4264 1024.3334,-1102.833 1029.1303,-1078.9662 1031.6934,-1060.7347"/>
+<polygon fill="#000000" stroke="#000000" points="1035.1767,-1061.0862 1032.958,-1050.7263 1028.2319,-1060.2086 1035.1767,-1061.0862"/>
+</g>
+<!-- OC999D -->
+<g id="node14" class="node">
+<title>OC999D</title>
+<g id="a_node14"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC999D" xlink:title="OC999D&#10;Kettenreaktion (The-real-KLOTZI)&#10;2009-12-06&#10;Traditional&#10;Archived&#10;9 founds">
+<path fill="#469b37" stroke="#ff0000" stroke-width="5" d="M599,-1266.4264C599,-1266.4264 558,-1266.4264 558,-1266.4264 552,-1266.4264 546,-1260.4264 546,-1254.4264 546,-1254.4264 546,-1242.4264 546,-1242.4264 546,-1236.4264 552,-1230.4264 558,-1230.4264 558,-1230.4264 599,-1230.4264 599,-1230.4264 605,-1230.4264 611,-1236.4264 611,-1242.4264 611,-1242.4264 611,-1254.4264 611,-1254.4264 611,-1260.4264 605,-1266.4264 599,-1266.4264"/>
+<text text-anchor="middle" x="578.5" y="-1243.4264" font-family="Times,serif" font-size="20.00" fill="#000000">Klotzi</text>
+</a>
+</g>
+</g>
+<!-- OC6FB2&#45;&gt;OC999D -->
+<g id="edge12" class="edge">
+<title>OC6FB2-&gt;OC999D</title>
+<path fill="none" stroke="#000000" d="M585.9766,-1302.2578C584.9071,-1294.5574 583.6353,-1285.4008 582.4468,-1276.843"/>
+<polygon fill="#000000" stroke="#000000" points="585.8999,-1276.2631 581.0574,-1266.8397 578.9664,-1277.2261 585.8999,-1276.2631"/>
+</g>
+<!-- 2010 -->
+<g id="node15" class="node">
+<title>2010</title>
+<text text-anchor="middle" x="32.5" y="-1170.2264" font-family="Times,serif" font-size="24.00" fill="#000000">2010</text>
+</g>
+<!-- 2009&#45;&gt;2010 -->
+<g id="edge13" class="edge">
+<title>2009-&gt;2010</title>
+<path fill="none" stroke="#000000" d="M32.5,-1230.2578C32.5,-1219.4264 32.5,-1205.714 32.5,-1194.8397"/>
+</g>
+<!-- OCC9BD -->
+<g id="node18" class="node">
+<title>OCC9BD</title>
+<g id="a_node18"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OCC9BD" xlink:title="OCC9BD&#10;Kettenreaktion (Golgafinch)&#10;2011-06-19&#10;Traditional&#10;Available&#10;16 founds">
+<path fill="#469b37" stroke="#000000" d="M1289,-1122.4264C1289,-1122.4264 1208,-1122.4264 1208,-1122.4264 1202,-1122.4264 1196,-1116.4264 1196,-1110.4264 1196,-1110.4264 1196,-1098.4264 1196,-1098.4264 1196,-1092.4264 1202,-1086.4264 1208,-1086.4264 1208,-1086.4264 1289,-1086.4264 1289,-1086.4264 1295,-1086.4264 1301,-1092.4264 1301,-1098.4264 1301,-1098.4264 1301,-1110.4264 1301,-1110.4264 1301,-1116.4264 1295,-1122.4264 1289,-1122.4264"/>
+<text text-anchor="middle" x="1248.5" y="-1099.4264" font-family="Times,serif" font-size="20.00" fill="#000000">Golgafinch</text>
+</a>
+</g>
+</g>
+<!-- OC311A&#45;&gt;OCC9BD -->
+<g id="edge16" class="edge">
+<title>OC311A-&gt;OCC9BD</title>
+<path fill="none" stroke="#000000" d="M1159.4184,-1230.1887C1177.1991,-1205.0865 1209.328,-1159.7281 1229.7525,-1130.8935"/>
+<polygon fill="#000000" stroke="#000000" points="1232.7624,-1132.6994 1235.6865,-1122.516 1227.0502,-1128.6532 1232.7624,-1132.6994"/>
+</g>
+<!-- OC9444 -->
+<g id="node12" class="node">
+<title>OC9444</title>
+<g id="a_node12"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC9444" xlink:title="OC9444&#10;Kettenreaktion&#10;2009-10-11&#10;Quiz&#10;Archived&#10;1 found">
+<path fill="#2a8fd2" stroke="#ff0000" stroke-width="5" d="M1472,-1266.4264C1472,-1266.4264 1407,-1266.4264 1407,-1266.4264 1401,-1266.4264 1395,-1260.4264 1395,-1254.4264 1395,-1254.4264 1395,-1242.4264 1395,-1242.4264 1395,-1236.4264 1401,-1230.4264 1407,-1230.4264 1407,-1230.4264 1472,-1230.4264 1472,-1230.4264 1478,-1230.4264 1484,-1236.4264 1484,-1242.4264 1484,-1242.4264 1484,-1254.4264 1484,-1254.4264 1484,-1260.4264 1478,-1266.4264 1472,-1266.4264"/>
+<text text-anchor="middle" x="1439.5" y="-1243.4264" font-family="Times,serif" font-size="20.00" fill="#000000">Puschb&#228;r</text>
+</a>
+</g>
+</g>
+<!-- OC899F&#45;&gt;OC9444 -->
+<g id="edge10" class="edge">
+<title>OC899F-&gt;OC9444</title>
+<path fill="none" stroke="#000000" d="M1377.0781,-1248.4264C1379.547,-1248.4264 1382.0158,-1248.4264 1384.4846,-1248.4264"/>
+<polygon fill="#000000" stroke="#000000" points="1384.6343,-1251.9265 1394.6343,-1248.4264 1384.6342,-1244.9265 1384.6343,-1251.9265"/>
+</g>
+<!-- OC131EE -->
+<g id="node31" class="node">
+<title>OC131EE</title>
+<g id="a_node31"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC131EE" xlink:title="OC131EE&#10;Kettenreaktion (Kassena Tomat)&#10;2016-08-09&#10;Virtual&#10;Available&#10;8 founds">
+<path fill="#ec66cd" stroke="#000000" d="M3304.5,-762.4264C3304.5,-762.4264 3188.5,-762.4264 3188.5,-762.4264 3182.5,-762.4264 3176.5,-756.4264 3176.5,-750.4264 3176.5,-750.4264 3176.5,-738.4264 3176.5,-738.4264 3176.5,-732.4264 3182.5,-726.4264 3188.5,-726.4264 3188.5,-726.4264 3304.5,-726.4264 3304.5,-726.4264 3310.5,-726.4264 3316.5,-732.4264 3316.5,-738.4264 3316.5,-738.4264 3316.5,-750.4264 3316.5,-750.4264 3316.5,-756.4264 3310.5,-762.4264 3304.5,-762.4264"/>
+<text text-anchor="middle" x="3246.5" y="-739.4264" font-family="Times,serif" font-size="20.00" fill="#000000">Kassena Tomat</text>
+</a>
+</g>
+</g>
+<!-- OC899F&#45;&gt;OC131EE -->
+<g id="edge29" class="edge">
+<title>OC899F-&gt;OC131EE</title>
+<path fill="none" stroke="#000000" d="M1377.1998,-1231.9455C1379.9987,-1231.4159 1382.7728,-1230.9073 1385.5,-1230.4264 1489.4946,-1212.09 2327.5,-1210.0252 2327.5,-1104.4264 2327.5,-1104.4264 2327.5,-1104.4264 2327.5,-888.4264 2327.5,-803.8809 2942.4165,-761.2984 3166.253,-748.5985"/>
+<polygon fill="#000000" stroke="#000000" points="3166.5051,-752.0899 3176.2929,-748.0341 3166.1122,-745.101 3166.5051,-752.0899"/>
+</g>
+<!-- 2011 -->
+<g id="node16" class="node">
+<title>2011</title>
+<text text-anchor="middle" x="32.5" y="-1098.2264" font-family="Times,serif" font-size="24.00" fill="#000000">2011</text>
+</g>
+<!-- 2010&#45;&gt;2011 -->
+<g id="edge14" class="edge">
+<title>2010-&gt;2011</title>
+<path fill="none" stroke="#000000" d="M32.5,-1158.2578C32.5,-1147.4264 32.5,-1133.714 32.5,-1122.8397"/>
+</g>
+<!-- 2012 -->
+<g id="node20" class="node">
+<title>2012</title>
+<text text-anchor="middle" x="32.5" y="-1026.2264" font-family="Times,serif" font-size="24.00" fill="#000000">2012</text>
+</g>
+<!-- 2011&#45;&gt;2012 -->
+<g id="edge18" class="edge">
+<title>2011-&gt;2012</title>
+<path fill="none" stroke="#000000" d="M32.5,-1086.2578C32.5,-1075.4264 32.5,-1061.714 32.5,-1050.8397"/>
+</g>
+<!-- OCE5E6 -->
+<g id="node21" class="node">
+<title>OCE5E6</title>
+<g id="a_node21"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OCE5E6" xlink:title="OCE5E6&#10;Kettenreaktion (ToWoNo)&#10;2012-07-18&#10;Traditional&#10;Archived&#10;0 founds">
+<path fill="#469b37" stroke="#ff0000" stroke-width="5" d="M1182,-1050.4264C1182,-1050.4264 1115,-1050.4264 1115,-1050.4264 1109,-1050.4264 1103,-1044.4264 1103,-1038.4264 1103,-1038.4264 1103,-1026.4264 1103,-1026.4264 1103,-1020.4264 1109,-1014.4264 1115,-1014.4264 1115,-1014.4264 1182,-1014.4264 1182,-1014.4264 1188,-1014.4264 1194,-1020.4264 1194,-1026.4264 1194,-1026.4264 1194,-1038.4264 1194,-1038.4264 1194,-1044.4264 1188,-1050.4264 1182,-1050.4264"/>
+<text text-anchor="middle" x="1148.5" y="-1027.4264" font-family="Times,serif" font-size="20.00" fill="#000000">ToWoNo</text>
+</a>
+</g>
+</g>
+<!-- OCC9BD&#45;&gt;OCE5E6 -->
+<g id="edge19" class="edge">
+<title>OCC9BD-&gt;OCE5E6</title>
+<path fill="none" stroke="#000000" d="M1223.2658,-1086.2578C1210.712,-1077.2191 1195.3717,-1066.174 1181.8609,-1056.4462"/>
+<polygon fill="#000000" stroke="#000000" points="1183.8866,-1053.5919 1173.7261,-1050.5892 1179.7964,-1059.2727 1183.8866,-1053.5919"/>
+</g>
+<!-- OC105AE -->
+<g id="node24" class="node">
+<title>OC105AE</title>
+<g id="a_node24"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC105AE" xlink:title="OC105AE&#10;Kettenreaktion (Egoist)&#10;2013-12-28&#10;Traditional&#10;Archived&#10;1 found">
+<path fill="#469b37" stroke="#ff0000" stroke-width="5" d="M1220.5,-978.4264C1220.5,-978.4264 1178.5,-978.4264 1178.5,-978.4264 1172.5,-978.4264 1166.5,-972.4264 1166.5,-966.4264 1166.5,-966.4264 1166.5,-954.4264 1166.5,-954.4264 1166.5,-948.4264 1172.5,-942.4264 1178.5,-942.4264 1178.5,-942.4264 1220.5,-942.4264 1220.5,-942.4264 1226.5,-942.4264 1232.5,-948.4264 1232.5,-954.4264 1232.5,-954.4264 1232.5,-966.4264 1232.5,-966.4264 1232.5,-972.4264 1226.5,-978.4264 1220.5,-978.4264"/>
+<text text-anchor="middle" x="1199.5" y="-955.4264" font-family="Times,serif" font-size="20.00" fill="#000000">Egoist</text>
+</a>
+</g>
+</g>
+<!-- OCC9BD&#45;&gt;OC105AE -->
+<g id="edge22" class="edge">
+<title>OCC9BD-&gt;OC105AE</title>
+<path fill="none" stroke="#000000" d="M1242.2941,-1086.1887C1233.8628,-1061.4111 1218.716,-1016.8978 1208.8896,-988.0203"/>
+<polygon fill="#000000" stroke="#000000" points="1212.1904,-986.8554 1205.6555,-978.516 1205.5635,-989.1105 1212.1904,-986.8554"/>
+</g>
+<!-- OC12B3F -->
+<g id="node28" class="node">
+<title>OC12B3F</title>
+<g id="a_node28"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC12B3F" xlink:title="OC12B3F&#10;Kettenreaktion (mati16348)&#10;2016-02-25&#10;Traditional&#10;Archived&#10;2 founds">
+<path fill="#469b37" stroke="#ff0000" stroke-width="5" d="M1163,-762.4264C1163,-762.4264 1086,-762.4264 1086,-762.4264 1080,-762.4264 1074,-756.4264 1074,-750.4264 1074,-750.4264 1074,-738.4264 1074,-738.4264 1074,-732.4264 1080,-726.4264 1086,-726.4264 1086,-726.4264 1163,-726.4264 1163,-726.4264 1169,-726.4264 1175,-732.4264 1175,-738.4264 1175,-738.4264 1175,-750.4264 1175,-750.4264 1175,-756.4264 1169,-762.4264 1163,-762.4264"/>
+<text text-anchor="middle" x="1124.5" y="-739.4264" font-family="Times,serif" font-size="20.00" fill="#000000">mati16348</text>
+</a>
+</g>
+</g>
+<!-- OCC9BD&#45;&gt;OC12B3F -->
+<g id="edge26" class="edge">
+<title>OCC9BD-&gt;OC12B3F</title>
+<path fill="none" stroke="#000000" d="M1250.9864,-1086.2814C1254.5013,-1059.0166 1260.5,-1005.8333 1260.5,-960.4264 1260.5,-960.4264 1260.5,-960.4264 1260.5,-888.4264 1260.5,-834.0784 1208.6641,-791.951 1168.9962,-767.6695"/>
+<polygon fill="#000000" stroke="#000000" points="1170.6184,-764.5623 1160.2324,-762.4689 1167.0461,-770.5822 1170.6184,-764.5623"/>
+</g>
+<!-- OC164E3 -->
+<g id="node49" class="node">
+<title>OC164E3</title>
+<g id="a_node49"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC164E3" xlink:title="OC164E3&#10;Kettenreaktion (fanleo+kosa)&#10;2020-09-11&#10;Traditional&#10;Archived&#10;1 found">
+<path fill="#469b37" stroke="#ff0000" stroke-width="5" d="M1343,-474.4264C1343,-474.4264 1254,-474.4264 1254,-474.4264 1248,-474.4264 1242,-468.4264 1242,-462.4264 1242,-462.4264 1242,-450.4264 1242,-450.4264 1242,-444.4264 1248,-438.4264 1254,-438.4264 1254,-438.4264 1343,-438.4264 1343,-438.4264 1349,-438.4264 1355,-444.4264 1355,-450.4264 1355,-450.4264 1355,-462.4264 1355,-462.4264 1355,-468.4264 1349,-474.4264 1343,-474.4264"/>
+<text text-anchor="middle" x="1298.5" y="-451.4264" font-family="Times,serif" font-size="20.00" fill="#000000">fanleo+kosa</text>
+</a>
+</g>
+</g>
+<!-- OCC9BD&#45;&gt;OC164E3 -->
+<g id="edge47" class="edge">
+<title>OCC9BD-&gt;OC164E3</title>
+<path fill="none" stroke="#000000" d="M1259.3493,-1086.0374C1274.0547,-1059.3255 1298.5,-1007.7973 1298.5,-960.4264 1298.5,-960.4264 1298.5,-960.4264 1298.5,-600.4264 1298.5,-560.3024 1298.5,-513.8895 1298.5,-484.8441"/>
+<polygon fill="#000000" stroke="#000000" points="1302.0001,-484.6117 1298.5,-474.6118 1295.0001,-484.6118 1302.0001,-484.6117"/>
+</g>
+<!-- OC17432 -->
+<g id="node58" class="node">
+<title>OC17432</title>
+<g id="a_node58"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17432" xlink:title="OC17432&#10;Kettenreaktion [Gamebreiti]&#10;2022-07-24&#10;Other&#10;Archived&#10;1 found">
+<path fill="#30a4a8" stroke="#ff0000" stroke-width="5" d="M1422,-324C1422,-324 1345,-324 1345,-324 1339,-324 1333,-318 1333,-312 1333,-312 1333,-300 1333,-300 1333,-294 1339,-288 1345,-288 1345,-288 1422,-288 1422,-288 1428,-288 1434,-294 1434,-300 1434,-300 1434,-312 1434,-312 1434,-318 1428,-324 1422,-324"/>
+<text text-anchor="middle" x="1383.5" y="-301" font-family="Times,serif" font-size="20.00" fill="#000000">gamebreiti</text>
+</a>
+</g>
+</g>
+<!-- OCC9BD&#45;&gt;OC17432 -->
+<g id="edge54" class="edge">
+<title>OCC9BD-&gt;OC17432</title>
+<path fill="none" stroke="#000000" d="M1283.9697,-1086.3154C1323.9678,-1063.0682 1383.5,-1018.6825 1383.5,-960.4264 1383.5,-960.4264 1383.5,-960.4264 1383.5,-456.4264 1383.5,-413.8619 1383.5,-364.5226 1383.5,-334.2878"/>
+<polygon fill="#000000" stroke="#000000" points="1387.0001,-334.061 1383.5,-324.061 1380.0001,-334.061 1387.0001,-334.061"/>
+</g>
+<!-- 2013 -->
+<g id="node23" class="node">
+<title>2013</title>
+<text text-anchor="middle" x="32.5" y="-954.2264" font-family="Times,serif" font-size="24.00" fill="#000000">2013</text>
+</g>
+<!-- 2012&#45;&gt;2013 -->
+<g id="edge21" class="edge">
+<title>2012-&gt;2013</title>
+<path fill="none" stroke="#000000" d="M32.5,-1014.2578C32.5,-1003.4264 32.5,-989.714 32.5,-978.8397"/>
+</g>
+<!-- 2014 -->
+<g id="node25" class="node">
+<title>2014</title>
+<text text-anchor="middle" x="32.5" y="-882.2264" font-family="Times,serif" font-size="24.00" fill="#000000">2014</text>
+</g>
+<!-- 2013&#45;&gt;2014 -->
+<g id="edge23" class="edge">
+<title>2013-&gt;2014</title>
+<path fill="none" stroke="#000000" d="M32.5,-942.2578C32.5,-931.4264 32.5,-917.714 32.5,-906.8397"/>
+</g>
+<!-- 2015 -->
+<g id="node26" class="node">
+<title>2015</title>
+<text text-anchor="middle" x="32.5" y="-810.2264" font-family="Times,serif" font-size="24.00" fill="#000000">2015</text>
+</g>
+<!-- 2014&#45;&gt;2015 -->
+<g id="edge24" class="edge">
+<title>2014-&gt;2015</title>
+<path fill="none" stroke="#000000" d="M32.5,-870.2578C32.5,-859.4264 32.5,-845.714 32.5,-834.8397"/>
+</g>
+<!-- 2016 -->
+<g id="node27" class="node">
+<title>2016</title>
+<text text-anchor="middle" x="32.5" y="-738.2264" font-family="Times,serif" font-size="24.00" fill="#000000">2016</text>
+</g>
+<!-- 2015&#45;&gt;2016 -->
+<g id="edge25" class="edge">
+<title>2015-&gt;2016</title>
+<path fill="none" stroke="#000000" d="M32.5,-798.2578C32.5,-787.4264 32.5,-773.714 32.5,-762.8397"/>
+</g>
+<!-- 2017 -->
+<g id="node33" class="node">
+<title>2017</title>
+<text text-anchor="middle" x="32.5" y="-666.2264" font-family="Times,serif" font-size="24.00" fill="#000000">2017</text>
+</g>
+<!-- 2016&#45;&gt;2017 -->
+<g id="edge31" class="edge">
+<title>2016-&gt;2017</title>
+<path fill="none" stroke="#000000" d="M32.5,-726.2578C32.5,-715.4264 32.5,-701.714 32.5,-690.8397"/>
+</g>
+<!-- OC12C12 -->
+<g id="node29" class="node">
+<title>OC12C12</title>
+<g id="a_node29"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC12C12" xlink:title="OC12C12&#10;Kettenreaktion( ATH01)&#10;2016-03-12&#10;Traditional&#10;Archived&#10;2 founds">
+<path fill="#469b37" stroke="#ff0000" stroke-width="5" d="M1258,-762.4264C1258,-762.4264 1205,-762.4264 1205,-762.4264 1199,-762.4264 1193,-756.4264 1193,-750.4264 1193,-750.4264 1193,-738.4264 1193,-738.4264 1193,-732.4264 1199,-726.4264 1205,-726.4264 1205,-726.4264 1258,-726.4264 1258,-726.4264 1264,-726.4264 1270,-732.4264 1270,-738.4264 1270,-738.4264 1270,-750.4264 1270,-750.4264 1270,-756.4264 1264,-762.4264 1258,-762.4264"/>
+<text text-anchor="middle" x="1231.5" y="-739.4264" font-family="Times,serif" font-size="20.00" fill="#000000">ATH01</text>
+</a>
+</g>
+</g>
+<!-- OC12B3F&#45;&gt;OC12C12 -->
+<g id="edge27" class="edge">
+<title>OC12B3F-&gt;OC12C12</title>
+<path fill="none" stroke="#000000" d="M1175.0742,-744.4264C1177.5539,-744.4264 1180.0335,-744.4264 1182.5132,-744.4264"/>
+<polygon fill="#000000" stroke="#000000" points="1182.7073,-747.9265 1192.7073,-744.4264 1182.7072,-740.9265 1182.7073,-747.9265"/>
+</g>
+<!-- OC1320A -->
+<g id="node32" class="node">
+<title>OC1320A</title>
+<g id="a_node32"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC1320A" xlink:title="OC1320A&#10;Kettenreaktion (SoF)&#10;2016-08-13&#10;Multi&#10;Archived&#10;1 found">
+<path fill="#f48839" stroke="#ff0000" stroke-width="5" d="M894.5,-762.4264C894.5,-762.4264 864.5,-762.4264 864.5,-762.4264 858.5,-762.4264 852.5,-756.4264 852.5,-750.4264 852.5,-750.4264 852.5,-738.4264 852.5,-738.4264 852.5,-732.4264 858.5,-726.4264 864.5,-726.4264 864.5,-726.4264 894.5,-726.4264 894.5,-726.4264 900.5,-726.4264 906.5,-732.4264 906.5,-738.4264 906.5,-738.4264 906.5,-750.4264 906.5,-750.4264 906.5,-756.4264 900.5,-762.4264 894.5,-762.4264"/>
+<text text-anchor="middle" x="879.5" y="-739.4264" font-family="Times,serif" font-size="20.00" fill="#000000">SoF</text>
+</a>
+</g>
+</g>
+<!-- OC131AB&#45;&gt;OC1320A -->
+<g id="edge30" class="edge">
+<title>OC131AB-&gt;OC1320A</title>
+<path fill="none" stroke="#000000" d="M834.5977,-744.4264C837.2067,-744.4264 839.8158,-744.4264 842.4249,-744.4264"/>
+<polygon fill="#000000" stroke="#000000" points="842.4885,-747.9265 852.4884,-744.4264 842.4884,-740.9265 842.4885,-747.9265"/>
+</g>
+<!-- OC13B5B -->
+<g id="node34" class="node">
+<title>OC13B5B</title>
+<g id="a_node34"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC13B5B" xlink:title="OC13B5B&#10;Kettenreaktion (Schatzforscher)&#10;2017-05-28&#10;Traditional&#10;Temporarily unavailable&#10;8 founds">
+<path fill="#469b37" stroke="#ffa500" stroke-width="5" d="M1075,-690.4264C1075,-690.4264 964,-690.4264 964,-690.4264 958,-690.4264 952,-684.4264 952,-678.4264 952,-678.4264 952,-666.4264 952,-666.4264 952,-660.4264 958,-654.4264 964,-654.4264 964,-654.4264 1075,-654.4264 1075,-654.4264 1081,-654.4264 1087,-660.4264 1087,-666.4264 1087,-666.4264 1087,-678.4264 1087,-678.4264 1087,-684.4264 1081,-690.4264 1075,-690.4264"/>
+<text text-anchor="middle" x="1019.5" y="-667.4264" font-family="Times,serif" font-size="20.00" fill="#000000">Schatzforscher</text>
+</a>
+</g>
+</g>
+<!-- OC131AB&#45;&gt;OC13B5B -->
+<g id="edge32" class="edge">
+<title>OC131AB-&gt;OC13B5B</title>
+<path fill="none" stroke="#000000" d="M824.0244,-726.3507C860.4803,-716.2939 906.0188,-703.7316 943.9685,-693.2627"/>
+<polygon fill="#000000" stroke="#000000" points="945.2395,-696.5429 953.9486,-690.5095 943.3779,-689.7949 945.2395,-696.5429"/>
+</g>
+<!-- OC17EE2 -->
+<g id="node79" class="node">
+<title>OC17EE2</title>
+<g id="a_node79"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17EE2" xlink:title="OC17EE2&#10;Kettenreaktion (Schatzforscher) - 1. Ausw&#228;rtsdose - HH&#10;2024-04-09&#10;Traditional&#10;Archived&#10;2 founds">
+<path fill="#469b37" stroke="#ff0000" stroke-width="5" d="M577,-180C577,-180 466,-180 466,-180 460,-180 454,-174 454,-168 454,-168 454,-156 454,-156 454,-150 460,-144 466,-144 466,-144 577,-144 577,-144 583,-144 589,-150 589,-156 589,-156 589,-168 589,-168 589,-174 583,-180 577,-180"/>
+<text text-anchor="middle" x="521.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">Schatzforscher</text>
+</a>
+</g>
+</g>
+<!-- OC131AB&#45;&gt;OC17EE2 -->
+<g id="edge75" class="edge">
+<title>OC131AB-&gt;OC17EE2</title>
+<path fill="none" stroke="#000000" d="M720.7146,-726.325C678.9487,-703.3734 617.5,-659.5578 617.5,-600.4264 617.5,-600.4264 617.5,-600.4264 617.5,-306 617.5,-257.9377 580.0183,-213.7161 551.8956,-187.3006"/>
+<polygon fill="#000000" stroke="#000000" points="553.9995,-184.4826 544.2507,-180.3339 549.2845,-189.6565 553.9995,-184.4826"/>
+</g>
+<!-- OC17EE3 -->
+<g id="node80" class="node">
+<title>OC17EE3</title>
+<g id="a_node80"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17EE3" xlink:title="OC17EE3&#10;Kettenreaktion (Schatzforscher) - 2. Ausw&#228;rtsdose - LPZ&#10;2024-04-10&#10;Traditional&#10;Archived&#10;1 found">
+<path fill="#469b37" stroke="#ff0000" stroke-width="5" d="M807,-180C807,-180 696,-180 696,-180 690,-180 684,-174 684,-168 684,-168 684,-156 684,-156 684,-150 690,-144 696,-144 696,-144 807,-144 807,-144 813,-144 819,-150 819,-156 819,-156 819,-168 819,-168 819,-174 813,-180 807,-180"/>
+<text text-anchor="middle" x="751.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">Schatzforscher</text>
+</a>
+</g>
+</g>
+<!-- OC131AB&#45;&gt;OC17EE3 -->
+<g id="edge76" class="edge">
+<title>OC131AB-&gt;OC17EE3</title>
+<path fill="none" stroke="#000000" d="M757.0496,-726.2548C754.9993,-698.956 751.5,-645.7298 751.5,-600.4264 751.5,-600.4264 751.5,-600.4264 751.5,-306 751.5,-265.876 751.5,-219.4631 751.5,-190.4177"/>
+<polygon fill="#000000" stroke="#000000" points="755.0001,-190.1853 751.5,-180.1854 748.0001,-190.1854 755.0001,-190.1853"/>
+</g>
+<!-- OC15AB5 -->
+<g id="node44" class="node">
+<title>OC15AB5</title>
+<g id="a_node44"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC15AB5" xlink:title="OC15AB5&#10;Kettenreaktion (dergitarrist + silvesterrakete)&#10;2019-09-08&#10;Virtual&#10;Available&#10;2 founds">
+<path fill="#ec66cd" stroke="#000000" d="M4532,-546.4264C4532,-546.4264 4453,-546.4264 4453,-546.4264 4447,-546.4264 4441,-540.4264 4441,-534.4264 4441,-534.4264 4441,-522.4264 4441,-522.4264 4441,-516.4264 4447,-510.4264 4453,-510.4264 4453,-510.4264 4532,-510.4264 4532,-510.4264 4538,-510.4264 4544,-516.4264 4544,-522.4264 4544,-522.4264 4544,-534.4264 4544,-534.4264 4544,-540.4264 4538,-546.4264 4532,-546.4264"/>
+<text text-anchor="middle" x="4492.5" y="-523.4264" font-family="Times,serif" font-size="20.00" fill="#000000">dergitarrist</text>
+</a>
+</g>
+</g>
+<!-- OC131EE&#45;&gt;OC15AB5 -->
+<g id="edge42" class="edge">
+<title>OC131EE-&gt;OC15AB5</title>
+<path fill="none" stroke="#000000" d="M3316.7231,-743.2899C3563.8594,-739.0219 4381.0338,-722.5313 4426.5,-690.4264 4470.1908,-659.5752 4485.0036,-594.5015 4489.9939,-556.8933"/>
+<polygon fill="#000000" stroke="#000000" points="4493.5102,-556.9588 4491.2029,-546.6183 4486.5582,-556.1407 4493.5102,-556.9588"/>
+</g>
+<!-- OC17CCB -->
+<g id="node67" class="node">
+<title>OC17CCB</title>
+<g id="a_node67"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17CCB" xlink:title="OC17CCB&#10;Kettenreaktion (Feuervogel123)&#10;2023-11-11&#10;Virtual&#10;Available&#10;5 founds">
+<path fill="#ec66cd" stroke="#000000" d="M991,-252C991,-252 880,-252 880,-252 874,-252 868,-246 868,-240 868,-240 868,-228 868,-228 868,-222 874,-216 880,-216 880,-216 991,-216 991,-216 997,-216 1003,-222 1003,-228 1003,-228 1003,-240 1003,-240 1003,-246 997,-252 991,-252"/>
+<text text-anchor="middle" x="935.5" y="-229" font-family="Times,serif" font-size="20.00" fill="#000000">Feuervogel123</text>
+</a>
+</g>
+</g>
+<!-- OC131EE&#45;&gt;OC17CCB -->
+<g id="edge63" class="edge">
+<title>OC131EE-&gt;OC17CCB</title>
+<path fill="none" stroke="#000000" d="M3176.3107,-743.8395C3019.6207,-741.7768 2629.6827,-732.4649 2306.5,-690.4264 2108.1312,-664.6232 1865.5,-800.4664 1865.5,-600.4264 1865.5,-600.4264 1865.5,-600.4264 1865.5,-381.2132 1865.5,-295.1819 1236.6209,-251.0939 1013.1454,-238.1429"/>
+<polygon fill="#000000" stroke="#000000" points="1013.3167,-234.6471 1003.1324,-237.5678 1012.9152,-241.6356 1013.3167,-234.6471"/>
+</g>
+<!-- OC17E9C -->
+<g id="node72" class="node">
+<title>OC17E9C</title>
+<g id="a_node72"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17E9C" xlink:title="OC17E9C&#10;Kettenreaktion (Joogy)&#10;2024-03-29&#10;Virtual&#10;Available&#10;4 founds">
+<path fill="#ec66cd" stroke="#000000" d="M1064,-180C1064,-180 1025,-180 1025,-180 1019,-180 1013,-174 1013,-168 1013,-168 1013,-156 1013,-156 1013,-150 1019,-144 1025,-144 1025,-144 1064,-144 1064,-144 1070,-144 1076,-150 1076,-156 1076,-156 1076,-168 1076,-168 1076,-174 1070,-180 1064,-180"/>
+<text text-anchor="middle" x="1044.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">Joogy</text>
+</a>
+</g>
+</g>
+<!-- OC131EE&#45;&gt;OC17E9C -->
+<g id="edge68" class="edge">
+<title>OC131EE-&gt;OC17E9C</title>
+<path fill="none" stroke="#000000" d="M3176.1395,-740.8945C2960.0437,-729.1193 2320.5,-686.9604 2320.5,-600.4264 2320.5,-600.4264 2320.5,-600.4264 2320.5,-306 2320.5,-170.8942 1263.6007,-213.2976 1086.347,-179.3609"/>
+<polygon fill="#000000" stroke="#000000" points="1086.9117,-175.9006 1076.388,-177.1265 1085.3792,-182.7309 1086.9117,-175.9006"/>
+</g>
+<!-- OC17EDC -->
+<g id="node77" class="node">
+<title>OC17EDC</title>
+<g id="a_node77"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17EDC" xlink:title="OC17EDC&#10;Kettenreaktion (Joogy)&#10;2024-04-07&#10;Virtual&#10;Available&#10;5 founds">
+<path fill="#ec66cd" stroke="#000000" d="M3185,-180C3185,-180 3146,-180 3146,-180 3140,-180 3134,-174 3134,-168 3134,-168 3134,-156 3134,-156 3134,-150 3140,-144 3146,-144 3146,-144 3185,-144 3185,-144 3191,-144 3197,-150 3197,-156 3197,-156 3197,-168 3197,-168 3197,-174 3191,-180 3185,-180"/>
+<text text-anchor="middle" x="3165.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">Joogy</text>
+</a>
+</g>
+</g>
+<!-- OC131EE&#45;&gt;OC17EDC -->
+<g id="edge73" class="edge">
+<title>OC131EE-&gt;OC17EDC</title>
+<path fill="none" stroke="#000000" d="M3228.1198,-726.2551C3204.2215,-700.5992 3165.5,-651.1965 3165.5,-600.4264 3165.5,-600.4264 3165.5,-600.4264 3165.5,-306 3165.5,-265.876 3165.5,-219.4631 3165.5,-190.4177"/>
+<polygon fill="#000000" stroke="#000000" points="3169.0001,-190.1853 3165.5,-180.1854 3162.0001,-190.1854 3169.0001,-190.1853"/>
+</g>
+<!-- OC17F37 -->
+<g id="node84" class="node">
+<title>OC17F37</title>
+<g id="a_node84"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17F37" xlink:title="OC17F37&#10;Kettenreaktion (Joogy) Linachedition&#10;2024-04-28&#10;Virtual&#10;Available&#10;4 founds">
+<path fill="#ec66cd" stroke="#000000" d="M3266,-180C3266,-180 3227,-180 3227,-180 3221,-180 3215,-174 3215,-168 3215,-168 3215,-156 3215,-156 3215,-150 3221,-144 3227,-144 3227,-144 3266,-144 3266,-144 3272,-144 3278,-150 3278,-156 3278,-156 3278,-168 3278,-168 3278,-174 3272,-180 3266,-180"/>
+<text text-anchor="middle" x="3246.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">Joogy</text>
+</a>
+</g>
+</g>
+<!-- OC131EE&#45;&gt;OC17F37 -->
+<g id="edge80" class="edge">
+<title>OC131EE-&gt;OC17F37</title>
+<path fill="none" stroke="#000000" d="M3246.5,-726.241C3246.5,-698.9247 3246.5,-645.6764 3246.5,-600.4264 3246.5,-600.4264 3246.5,-600.4264 3246.5,-306 3246.5,-265.876 3246.5,-219.4631 3246.5,-190.4177"/>
+<polygon fill="#000000" stroke="#000000" points="3250.0001,-190.1853 3246.5,-180.1854 3243.0001,-190.1854 3250.0001,-190.1853"/>
+</g>
+<!-- OC17F45 -->
+<g id="node86" class="node">
+<title>OC17F45</title>
+<g id="a_node86"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17F45" xlink:title="OC17F45&#10;Kettenreaktion (Joogy) Bad D&#252;rrheim-Edition&#10;2024-05-01&#10;Virtual&#10;Available&#10;3 founds">
+<path fill="#ec66cd" stroke="#000000" d="M3347,-180C3347,-180 3308,-180 3308,-180 3302,-180 3296,-174 3296,-168 3296,-168 3296,-156 3296,-156 3296,-150 3302,-144 3308,-144 3308,-144 3347,-144 3347,-144 3353,-144 3359,-150 3359,-156 3359,-156 3359,-168 3359,-168 3359,-174 3353,-180 3347,-180"/>
+<text text-anchor="middle" x="3327.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">Joogy</text>
+</a>
+</g>
+</g>
+<!-- OC131EE&#45;&gt;OC17F45 -->
+<g id="edge82" class="edge">
+<title>OC131EE-&gt;OC17F45</title>
+<path fill="none" stroke="#000000" d="M3254.5588,-726.1932C3265.7134,-699.2512 3284.5,-646.9669 3284.5,-600.4264 3284.5,-600.4264 3284.5,-600.4264 3284.5,-306 3284.5,-263.9897 3301.5108,-217.8592 3314.1339,-189.4108"/>
+<polygon fill="#000000" stroke="#000000" points="3317.406,-190.6713 3318.3808,-180.1214 3311.0398,-187.7607 3317.406,-190.6713"/>
+</g>
+<!-- OC17F5A -->
+<g id="node89" class="node">
+<title>OC17F5A</title>
+<g id="a_node89"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17F5A" xlink:title="OC17F5A&#10;Kettenreaktion (Joogy) Riedlingenedition&#10;2024-05-08&#10;Virtual&#10;Archived&#10;1 found">
+<path fill="#ec66cd" stroke="#ff0000" stroke-width="5" d="M3561,-180C3561,-180 3522,-180 3522,-180 3516,-180 3510,-174 3510,-168 3510,-168 3510,-156 3510,-156 3510,-150 3516,-144 3522,-144 3522,-144 3561,-144 3561,-144 3567,-144 3573,-150 3573,-156 3573,-156 3573,-168 3573,-168 3573,-174 3567,-180 3561,-180"/>
+<text text-anchor="middle" x="3541.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">Joogy</text>
+</a>
+</g>
+</g>
+<!-- OC131EE&#45;&gt;OC17F5A -->
+<g id="edge85" class="edge">
+<title>OC131EE-&gt;OC17F5A</title>
+<path fill="none" stroke="#000000" d="M3263.7456,-726.045C3286.1688,-700.1454 3322.5,-650.4612 3322.5,-600.4264 3322.5,-600.4264 3322.5,-600.4264 3322.5,-306 3322.5,-265.1184 3312.8042,-245.118 3341.5,-216 3392.3582,-164.3936 3431.6813,-202.6665 3500.5,-180 3500.5969,-179.9681 3500.6939,-179.936 3500.791,-179.9038"/>
+<polygon fill="#000000" stroke="#000000" points="3501.7538,-183.2782 3509.9497,-176.5642 3499.3558,-176.7018 3501.7538,-183.2782"/>
+</g>
+<!-- OC17F65 -->
+<g id="node92" class="node">
+<title>OC17F65</title>
+<g id="a_node92"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17F65" xlink:title="OC17F65&#10;Kettenreaktion (Joogy) - Bussen - Edition&#10;2024-05-11&#10;Virtual&#10;Available&#10;1 found">
+<path fill="#ec66cd" stroke="#000000" d="M4432,-180C4432,-180 4393,-180 4393,-180 4387,-180 4381,-174 4381,-168 4381,-168 4381,-156 4381,-156 4381,-150 4387,-144 4393,-144 4393,-144 4432,-144 4432,-144 4438,-144 4444,-150 4444,-156 4444,-156 4444,-168 4444,-168 4444,-174 4438,-180 4432,-180"/>
+<text text-anchor="middle" x="4412.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">Joogy</text>
+</a>
+</g>
+</g>
+<!-- OC131EE&#45;&gt;OC17F65 -->
+<g id="edge88" class="edge">
+<title>OC131EE-&gt;OC17F65</title>
+<path fill="none" stroke="#000000" d="M3316.8127,-743.1793C3568.9032,-737.7904 4412.5,-711.4617 4412.5,-600.4264 4412.5,-600.4264 4412.5,-600.4264 4412.5,-306 4412.5,-265.876 4412.5,-219.4631 4412.5,-190.4177"/>
+<polygon fill="#000000" stroke="#000000" points="4416.0001,-190.1853 4412.5,-180.1854 4409.0001,-190.1854 4416.0001,-190.1853"/>
+</g>
+<!-- 2018 -->
+<g id="node37" class="node">
+<title>2018</title>
+<text text-anchor="middle" x="32.5" y="-594.2264" font-family="Times,serif" font-size="24.00" fill="#000000">2018</text>
+</g>
+<!-- 2017&#45;&gt;2018 -->
+<g id="edge35" class="edge">
+<title>2017-&gt;2018</title>
+<path fill="none" stroke="#000000" d="M32.5,-654.2578C32.5,-643.4264 32.5,-629.714 32.5,-618.8397"/>
+</g>
+<!-- OC13ECE -->
+<g id="node35" class="node">
+<title>OC13ECE</title>
+<g id="a_node35"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC13ECE" xlink:title="OC13ECE&#10;Kettenreaktion (claralucia9)&#10;2017-09-10&#10;Traditional&#10;Archived&#10;11 founds">
+<path fill="#469b37" stroke="#ff0000" stroke-width="5" d="M3474.5,-690.4264C3474.5,-690.4264 3394.5,-690.4264 3394.5,-690.4264 3388.5,-690.4264 3382.5,-684.4264 3382.5,-678.4264 3382.5,-678.4264 3382.5,-666.4264 3382.5,-666.4264 3382.5,-660.4264 3388.5,-654.4264 3394.5,-654.4264 3394.5,-654.4264 3474.5,-654.4264 3474.5,-654.4264 3480.5,-654.4264 3486.5,-660.4264 3486.5,-666.4264 3486.5,-666.4264 3486.5,-678.4264 3486.5,-678.4264 3486.5,-684.4264 3480.5,-690.4264 3474.5,-690.4264"/>
+<text text-anchor="middle" x="3434.5" y="-667.4264" font-family="Times,serif" font-size="20.00" fill="#000000">clearlucid9</text>
+</a>
+</g>
+</g>
+<!-- OC13B5B&#45;&gt;OC13ECE -->
+<g id="edge33" class="edge">
+<title>OC13B5B-&gt;OC13ECE</title>
+<path fill="none" stroke="#000000" d="M1087.0092,-672.4264C1848.7592,-672.4264 2610.5093,-672.4264 3372.2593,-672.4264"/>
+<polygon fill="#000000" stroke="#000000" points="3372.3463,-675.9265 3382.3463,-672.4264 3372.3462,-668.9265 3372.3463,-675.9265"/>
+</g>
+<!-- OC15EB6 -->
+<g id="node46" class="node">
+<title>OC15EB6</title>
+<g id="a_node46"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC15EB6" xlink:title="OC15EB6&#10;Kettenreaktion (baer2006)&#10;2020-03-24&#10;Traditional&#10;Available&#10;5 founds">
+<path fill="#469b37" stroke="#000000" d="M1052.5,-474.4264C1052.5,-474.4264 986.5,-474.4264 986.5,-474.4264 980.5,-474.4264 974.5,-468.4264 974.5,-462.4264 974.5,-462.4264 974.5,-450.4264 974.5,-450.4264 974.5,-444.4264 980.5,-438.4264 986.5,-438.4264 986.5,-438.4264 1052.5,-438.4264 1052.5,-438.4264 1058.5,-438.4264 1064.5,-444.4264 1064.5,-450.4264 1064.5,-450.4264 1064.5,-462.4264 1064.5,-462.4264 1064.5,-468.4264 1058.5,-474.4264 1052.5,-474.4264"/>
+<text text-anchor="middle" x="1019.5" y="-451.4264" font-family="Times,serif" font-size="20.00" fill="#000000">baer2006</text>
+</a>
+</g>
+</g>
+<!-- OC13B5B&#45;&gt;OC15EB6 -->
+<g id="edge44" class="edge">
+<title>OC13B5B-&gt;OC15EB6</title>
+<path fill="none" stroke="#000000" d="M1019.5,-654.3819C1019.5,-616.8202 1019.5,-529.9805 1019.5,-484.8367"/>
+<polygon fill="#000000" stroke="#000000" points="1023.0001,-484.5714 1019.5,-474.5715 1016.0001,-484.5715 1023.0001,-484.5714"/>
+</g>
+<!-- OC13FCE -->
+<g id="node36" class="node">
+<title>OC13FCE</title>
+<g id="a_node36"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC13FCE" xlink:title="OC13FCE&#10;Kettenreaktion (MikeFoxtrot)&#10;2017-10-08&#10;Traditional&#10;Available&#10;17 founds">
+<path fill="#469b37" stroke="#000000" d="M3806.5,-690.4264C3806.5,-690.4264 3714.5,-690.4264 3714.5,-690.4264 3708.5,-690.4264 3702.5,-684.4264 3702.5,-678.4264 3702.5,-678.4264 3702.5,-666.4264 3702.5,-666.4264 3702.5,-660.4264 3708.5,-654.4264 3714.5,-654.4264 3714.5,-654.4264 3806.5,-654.4264 3806.5,-654.4264 3812.5,-654.4264 3818.5,-660.4264 3818.5,-666.4264 3818.5,-666.4264 3818.5,-678.4264 3818.5,-678.4264 3818.5,-684.4264 3812.5,-690.4264 3806.5,-690.4264"/>
+<text text-anchor="middle" x="3760.5" y="-667.4264" font-family="Times,serif" font-size="20.00" fill="#000000">MikeFoxtrot</text>
+</a>
+</g>
+</g>
+<!-- OC13ECE&#45;&gt;OC13FCE -->
+<g id="edge34" class="edge">
+<title>OC13ECE-&gt;OC13FCE</title>
+<path fill="none" stroke="#000000" d="M3486.7109,-672.4264C3555.2626,-672.4264 3623.8144,-672.4264 3692.3661,-672.4264"/>
+<polygon fill="#000000" stroke="#000000" points="3692.4803,-675.9265 3702.4802,-672.4264 3692.4802,-668.9265 3692.4803,-675.9265"/>
+</g>
+<!-- OC147E2 -->
+<g id="node39" class="node">
+<title>OC147E2</title>
+<g id="a_node39"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC147E2" xlink:title="OC147E2&#10;Kettenreaktion (rohash)&#10;2018-05-12&#10;Multi&#10;Archived&#10;3 founds">
+<path fill="#f48839" stroke="#ff0000" stroke-width="5" d="M3482,-618.4264C3482,-618.4264 3437,-618.4264 3437,-618.4264 3431,-618.4264 3425,-612.4264 3425,-606.4264 3425,-606.4264 3425,-594.4264 3425,-594.4264 3425,-588.4264 3431,-582.4264 3437,-582.4264 3437,-582.4264 3482,-582.4264 3482,-582.4264 3488,-582.4264 3494,-588.4264 3494,-594.4264 3494,-594.4264 3494,-606.4264 3494,-606.4264 3494,-612.4264 3488,-618.4264 3482,-618.4264"/>
+<text text-anchor="middle" x="3459.5" y="-595.4264" font-family="Times,serif" font-size="20.00" fill="#000000">rohash</text>
+</a>
+</g>
+</g>
+<!-- OC13ECE&#45;&gt;OC147E2 -->
+<g id="edge37" class="edge">
+<title>OC13ECE-&gt;OC147E2</title>
+<path fill="none" stroke="#000000" d="M3440.8086,-654.2578C3443.5117,-646.4727 3446.7316,-637.1993 3449.731,-628.5611"/>
+<polygon fill="#000000" stroke="#000000" points="3453.1327,-629.4345 3453.1065,-618.8397 3446.52,-627.1384 3453.1327,-629.4345"/>
+</g>
+<!-- OC179FF -->
+<g id="node66" class="node">
+<title>OC179FF</title>
+<g id="a_node66"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC179FF" xlink:title="OC179FF&#10;Kettenreaktion (Wrtlbrmpft)&#10;2023-05-23&#10;Traditional&#10;Available&#10;4 founds">
+<path fill="#469b37" stroke="#000000" d="M3446,-252C3446,-252 3363,-252 3363,-252 3357,-252 3351,-246 3351,-240 3351,-240 3351,-228 3351,-228 3351,-222 3357,-216 3363,-216 3363,-216 3446,-216 3446,-216 3452,-216 3458,-222 3458,-228 3458,-228 3458,-240 3458,-240 3458,-246 3452,-252 3446,-252"/>
+<text text-anchor="middle" x="3404.5" y="-229" font-family="Times,serif" font-size="20.00" fill="#000000">Wrtlbrmpft</text>
+</a>
+</g>
+</g>
+<!-- OC13ECE&#45;&gt;OC179FF -->
+<g id="edge62" class="edge">
+<title>OC13ECE-&gt;OC179FF</title>
+<path fill="none" stroke="#000000" d="M3426.4412,-654.1932C3415.2866,-627.2512 3396.5,-574.9669 3396.5,-528.4264 3396.5,-528.4264 3396.5,-528.4264 3396.5,-381.2132 3396.5,-339.7244 3399.7073,-291.7552 3402.0604,-262.1456"/>
+<polygon fill="#000000" stroke="#000000" points="3405.554,-262.3657 3402.8811,-252.1135 3398.5773,-261.7948 3405.554,-262.3657"/>
+</g>
+<!-- OC147A9 -->
+<g id="node38" class="node">
+<title>OC147A9</title>
+<g id="a_node38"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC147A9" xlink:title="OC147A9&#10;Kettenreaktion (Biman)&#10;2018-05-19&#10;Quiz&#10;Available&#10;7 founds">
+<path fill="#2a8fd2" stroke="#000000" d="M3608.5,-618.4264C3608.5,-618.4264 3562.5,-618.4264 3562.5,-618.4264 3556.5,-618.4264 3550.5,-612.4264 3550.5,-606.4264 3550.5,-606.4264 3550.5,-594.4264 3550.5,-594.4264 3550.5,-588.4264 3556.5,-582.4264 3562.5,-582.4264 3562.5,-582.4264 3608.5,-582.4264 3608.5,-582.4264 3614.5,-582.4264 3620.5,-588.4264 3620.5,-594.4264 3620.5,-594.4264 3620.5,-606.4264 3620.5,-606.4264 3620.5,-612.4264 3614.5,-618.4264 3608.5,-618.4264"/>
+<text text-anchor="middle" x="3585.5" y="-595.4264" font-family="Times,serif" font-size="20.00" fill="#000000">Biman</text>
+</a>
+</g>
+</g>
+<!-- OC13FCE&#45;&gt;OC147A9 -->
+<g id="edge36" class="edge">
+<title>OC13FCE-&gt;OC147A9</title>
+<path fill="none" stroke="#000000" d="M3716.3401,-654.2578C3689.9174,-643.3867 3656.4406,-629.6134 3629.9641,-618.7202"/>
+<polygon fill="#000000" stroke="#000000" points="3631.1319,-615.4161 3620.5523,-614.8479 3628.4685,-621.8896 3631.1319,-615.4161"/>
+</g>
+<!-- OC14D23 -->
+<g id="node40" class="node">
+<title>OC14D23</title>
+<g id="a_node40"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC14D23" xlink:title="OC14D23&#10;Kettenreaktion (TeamMB) - Hofbr&#228;uhaus Berchtesgaden&#10;2018-11-19&#10;Virtual&#10;Available&#10;3 founds">
+<path fill="#ec66cd" stroke="#000000" d="M3720.5,-618.4264C3720.5,-618.4264 3650.5,-618.4264 3650.5,-618.4264 3644.5,-618.4264 3638.5,-612.4264 3638.5,-606.4264 3638.5,-606.4264 3638.5,-594.4264 3638.5,-594.4264 3638.5,-588.4264 3644.5,-582.4264 3650.5,-582.4264 3650.5,-582.4264 3720.5,-582.4264 3720.5,-582.4264 3726.5,-582.4264 3732.5,-588.4264 3732.5,-594.4264 3732.5,-594.4264 3732.5,-606.4264 3732.5,-606.4264 3732.5,-612.4264 3726.5,-618.4264 3720.5,-618.4264"/>
+<text text-anchor="middle" x="3685.5" y="-595.4264" font-family="Times,serif" font-size="20.00" fill="#000000">TeamMB</text>
+</a>
+</g>
+</g>
+<!-- OC13FCE&#45;&gt;OC14D23 -->
+<g id="edge38" class="edge">
+<title>OC13FCE-&gt;OC14D23</title>
+<path fill="none" stroke="#000000" d="M3741.5743,-654.2578C3732.5143,-645.5601 3721.5191,-635.0047 3711.6735,-625.5529"/>
+<polygon fill="#000000" stroke="#000000" points="3714.0574,-622.9897 3704.4196,-618.5892 3709.2096,-628.0394 3714.0574,-622.9897"/>
+</g>
+<!-- OC151E9 -->
+<g id="node42" class="node">
+<title>OC151E9</title>
+<g id="a_node42"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC151E9" xlink:title="OC151E9&#10;Kettenreaktion (TeamMB) II - Christuskirche in Berchtesgaden&#10;2019-03-23&#10;Virtual&#10;Available&#10;2 founds">
+<path fill="#ec66cd" stroke="#000000" d="M3758.5,-546.4264C3758.5,-546.4264 3688.5,-546.4264 3688.5,-546.4264 3682.5,-546.4264 3676.5,-540.4264 3676.5,-534.4264 3676.5,-534.4264 3676.5,-522.4264 3676.5,-522.4264 3676.5,-516.4264 3682.5,-510.4264 3688.5,-510.4264 3688.5,-510.4264 3758.5,-510.4264 3758.5,-510.4264 3764.5,-510.4264 3770.5,-516.4264 3770.5,-522.4264 3770.5,-522.4264 3770.5,-534.4264 3770.5,-534.4264 3770.5,-540.4264 3764.5,-546.4264 3758.5,-546.4264"/>
+<text text-anchor="middle" x="3723.5" y="-523.4264" font-family="Times,serif" font-size="20.00" fill="#000000">TeamMB</text>
+</a>
+</g>
+</g>
+<!-- OC13FCE&#45;&gt;OC151E9 -->
+<g id="edge40" class="edge">
+<title>OC13FCE-&gt;OC151E9</title>
+<path fill="none" stroke="#000000" d="M3757.3105,-654.3532C3753.9391,-636.0775 3748.1897,-607.0862 3741.5,-582.4264 3739.1823,-573.883 3736.2827,-564.7067 3733.4922,-556.3866"/>
+<polygon fill="#000000" stroke="#000000" points="3736.7458,-555.0846 3730.1889,-546.7625 3730.125,-557.3571 3736.7458,-555.0846"/>
+</g>
+<!-- OC16134 -->
+<g id="node47" class="node">
+<title>OC16134</title>
+<g id="a_node47"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC16134" xlink:title="OC16134&#10;Kettenreaktion (rkschlotte)&#10;2020-05-10&#10;Traditional&#10;Available&#10;9 founds">
+<path fill="#469b37" stroke="#000000" d="M3763.5,-474.4264C3763.5,-474.4264 3693.5,-474.4264 3693.5,-474.4264 3687.5,-474.4264 3681.5,-468.4264 3681.5,-462.4264 3681.5,-462.4264 3681.5,-450.4264 3681.5,-450.4264 3681.5,-444.4264 3687.5,-438.4264 3693.5,-438.4264 3693.5,-438.4264 3763.5,-438.4264 3763.5,-438.4264 3769.5,-438.4264 3775.5,-444.4264 3775.5,-450.4264 3775.5,-450.4264 3775.5,-462.4264 3775.5,-462.4264 3775.5,-468.4264 3769.5,-474.4264 3763.5,-474.4264"/>
+<text text-anchor="middle" x="3728.5" y="-451.4264" font-family="Times,serif" font-size="20.00" fill="#000000">rkschlotte</text>
+</a>
+</g>
+</g>
+<!-- OC13FCE&#45;&gt;OC16134 -->
+<g id="edge45" class="edge">
+<title>OC13FCE-&gt;OC16134</title>
+<path fill="none" stroke="#000000" d="M3768.1606,-654.1885C3779.9081,-623.3932 3799.064,-559.6342 3779.5,-510.4264 3775.2324,-499.6924 3767.7069,-489.8585 3759.7261,-481.6092"/>
+<polygon fill="#000000" stroke="#000000" points="3761.9779,-478.9185 3752.3491,-474.4984 3757.1199,-483.9583 3761.9779,-478.9185"/>
+</g>
+<!-- OC16C5D -->
+<g id="node54" class="node">
+<title>OC16C5D</title>
+<g id="a_node54"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC16C5D" xlink:title="OC16C5D&#10;Kettenreaktion (DerTraumT&#228;nzer)&#10;2021-06-14&#10;Traditional&#10;Available&#10;14 founds">
+<path fill="#469b37" stroke="#000000" d="M4278,-399.2132C4278,-399.2132 4147,-399.2132 4147,-399.2132 4141,-399.2132 4135,-393.2132 4135,-387.2132 4135,-387.2132 4135,-375.2132 4135,-375.2132 4135,-369.2132 4141,-363.2132 4147,-363.2132 4147,-363.2132 4278,-363.2132 4278,-363.2132 4284,-363.2132 4290,-369.2132 4290,-375.2132 4290,-375.2132 4290,-387.2132 4290,-387.2132 4290,-393.2132 4284,-399.2132 4278,-399.2132"/>
+<text text-anchor="middle" x="4212.5" y="-376.2132" font-family="Times,serif" font-size="20.00" fill="#000000">DerTraumT&#228;nzer</text>
+</a>
+</g>
+</g>
+<!-- OC13FCE&#45;&gt;OC16C5D -->
+<g id="edge51" class="edge">
+<title>OC13FCE-&gt;OC16C5D</title>
+<path fill="none" stroke="#000000" d="M3818.6892,-663.2322C3892.5971,-649.0756 4020.914,-615.9425 4107.5,-546.4264 4154.0096,-509.0859 4186.0975,-445.2967 4201.6789,-408.8716"/>
+<polygon fill="#000000" stroke="#000000" points="4205.023,-409.9454 4205.6342,-399.3682 4198.5603,-407.2556 4205.023,-409.9454"/>
+</g>
+<!-- OC17496 -->
+<g id="node59" class="node">
+<title>OC17496</title>
+<g id="a_node59"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17496" xlink:title="OC17496&#10;Kettenreaktion (Feluko)&#10;2022-08-16&#10;Traditional&#10;Available&#10;2 founds">
+<path fill="#469b37" stroke="#000000" d="M4194,-324C4194,-324 4147,-324 4147,-324 4141,-324 4135,-318 4135,-312 4135,-312 4135,-300 4135,-300 4135,-294 4141,-288 4147,-288 4147,-288 4194,-288 4194,-288 4200,-288 4206,-294 4206,-300 4206,-300 4206,-312 4206,-312 4206,-318 4200,-324 4194,-324"/>
+<text text-anchor="middle" x="4170.5" y="-301" font-family="Times,serif" font-size="20.00" fill="#000000">Feluko</text>
+</a>
+</g>
+</g>
+<!-- OC13FCE&#45;&gt;OC17496 -->
+<g id="edge55" class="edge">
+<title>OC13FCE-&gt;OC17496</title>
+<path fill="none" stroke="#000000" d="M3818.6367,-669.7384C3961.5544,-661.5514 4318.5,-630.8514 4318.5,-528.4264 4318.5,-528.4264 4318.5,-528.4264 4318.5,-456.4264 4318.5,-412.6581 4326.2941,-393.8106 4298.5,-360 4297.0413,-358.2255 4251.9666,-339.4304 4215.7172,-324.5063"/>
+<polygon fill="#000000" stroke="#000000" points="4216.8278,-321.1787 4206.2481,-320.613 4214.1659,-327.6529 4216.8278,-321.1787"/>
+</g>
+<!-- OC1760D -->
+<g id="node63" class="node">
+<title>OC1760D</title>
+<g id="a_node63"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC1760D" xlink:title="OC1760D&#10;Kettenreaktion (Tungmar)&#10;2023-03-29&#10;Traditional&#10;Available&#10;3 founds">
+<path fill="#469b37" stroke="#000000" d="M3738,-252C3738,-252 3673,-252 3673,-252 3667,-252 3661,-246 3661,-240 3661,-240 3661,-228 3661,-228 3661,-222 3667,-216 3673,-216 3673,-216 3738,-216 3738,-216 3744,-216 3750,-222 3750,-228 3750,-228 3750,-240 3750,-240 3750,-246 3744,-252 3738,-252"/>
+<text text-anchor="middle" x="3705.5" y="-229" font-family="Times,serif" font-size="20.00" fill="#000000">Tungmar</text>
+</a>
+</g>
+</g>
+<!-- OC13FCE&#45;&gt;OC1760D -->
+<g id="edge59" class="edge">
+<title>OC13FCE-&gt;OC1760D</title>
+<path fill="none" stroke="#000000" d="M3777.7456,-654.045C3800.1688,-628.1454 3836.5,-578.4612 3836.5,-528.4264 3836.5,-528.4264 3836.5,-528.4264 3836.5,-381.2132 3836.5,-326.5063 3785.3881,-282.7052 3747.0167,-257.5304"/>
+<polygon fill="#000000" stroke="#000000" points="3748.8714,-254.5622 3738.5568,-252.1415 3745.1106,-260.4661 3748.8714,-254.5622"/>
+</g>
+<!-- OC17774 -->
+<g id="node64" class="node">
+<title>OC17774</title>
+<g id="a_node64"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17774" xlink:title="OC17774&#10;Kettenreaktion (Titloleli)&#10;2023-02-03&#10;Traditional&#10;Available&#10;2 founds">
+<path fill="#469b37" stroke="#000000" d="M3550,-252C3550,-252 3495,-252 3495,-252 3489,-252 3483,-246 3483,-240 3483,-240 3483,-228 3483,-228 3483,-222 3489,-216 3495,-216 3495,-216 3550,-216 3550,-216 3556,-216 3562,-222 3562,-228 3562,-228 3562,-240 3562,-240 3562,-246 3556,-252 3550,-252"/>
+<text text-anchor="middle" x="3522.5" y="-229" font-family="Times,serif" font-size="20.00" fill="#000000">Titloleli</text>
+</a>
+</g>
+</g>
+<!-- OC13FCE&#45;&gt;OC17774 -->
+<g id="edge60" class="edge">
+<title>OC13FCE-&gt;OC17774</title>
+<path fill="none" stroke="#000000" d="M3702.2561,-665.1161C3645.1379,-656.7491 3563.5138,-641.1948 3541.5,-618.4264 3513.0834,-589.0358 3522.5,-569.308 3522.5,-528.4264 3522.5,-528.4264 3522.5,-528.4264 3522.5,-381.2132 3522.5,-339.7855 3522.5,-291.8001 3522.5,-262.1703"/>
+<polygon fill="#000000" stroke="#000000" points="3526.0001,-262.1307 3522.5,-252.1307 3519.0001,-262.1308 3526.0001,-262.1307"/>
+</g>
+<!-- 2019 -->
+<g id="node41" class="node">
+<title>2019</title>
+<text text-anchor="middle" x="32.5" y="-522.2264" font-family="Times,serif" font-size="24.00" fill="#000000">2019</text>
+</g>
+<!-- 2018&#45;&gt;2019 -->
+<g id="edge39" class="edge">
+<title>2018-&gt;2019</title>
+<path fill="none" stroke="#000000" d="M32.5,-582.2578C32.5,-571.4264 32.5,-557.714 32.5,-546.8397"/>
+</g>
+<!-- 2020 -->
+<g id="node45" class="node">
+<title>2020</title>
+<text text-anchor="middle" x="32.5" y="-450.2264" font-family="Times,serif" font-size="24.00" fill="#000000">2020</text>
+</g>
+<!-- 2019&#45;&gt;2020 -->
+<g id="edge43" class="edge">
+<title>2019-&gt;2020</title>
+<path fill="none" stroke="#000000" d="M32.5,-510.2578C32.5,-499.4264 32.5,-485.714 32.5,-474.8397"/>
+</g>
+<!-- OC1595B -->
+<g id="node43" class="node">
+<title>OC1595B</title>
+<g id="a_node43"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC1595B" xlink:title="OC1595B&#10;Kettenreaktion (Valar.Morghulis) - Das Seefelder Einhorn&#10;2019-07-23&#10;Virtual&#10;Available&#10;7 founds">
+<path fill="#ec66cd" stroke="#000000" d="M4086.5,-546.4264C4086.5,-546.4264 3962.5,-546.4264 3962.5,-546.4264 3956.5,-546.4264 3950.5,-540.4264 3950.5,-534.4264 3950.5,-534.4264 3950.5,-522.4264 3950.5,-522.4264 3950.5,-516.4264 3956.5,-510.4264 3962.5,-510.4264 3962.5,-510.4264 4086.5,-510.4264 4086.5,-510.4264 4092.5,-510.4264 4098.5,-516.4264 4098.5,-522.4264 4098.5,-522.4264 4098.5,-534.4264 4098.5,-534.4264 4098.5,-540.4264 4092.5,-546.4264 4086.5,-546.4264"/>
+<text text-anchor="middle" x="4024.5" y="-523.4264" font-family="Times,serif" font-size="20.00" fill="#000000">Valar.Morghulis</text>
+</a>
+</g>
+</g>
+<!-- OC151E9&#45;&gt;OC1595B -->
+<g id="edge41" class="edge">
+<title>OC151E9-&gt;OC1595B</title>
+<path fill="none" stroke="#000000" d="M3770.5313,-528.4264C3826.9957,-528.4264 3883.4601,-528.4264 3939.9245,-528.4264"/>
+<polygon fill="#000000" stroke="#000000" points="3940.0951,-531.9265 3950.0951,-528.4264 3940.0951,-524.9265 3940.0951,-531.9265"/>
+</g>
+<!-- OC16345 -->
+<g id="node48" class="node">
+<title>OC16345</title>
+<g id="a_node48"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC16345" xlink:title="OC16345&#10;Kettenreaktion (luzzi-reloaded) - Tschernobyl&#10;2020-07-06&#10;Virtual&#10;Available&#10;1 found">
+<path fill="#ec66cd" stroke="#000000" d="M3984.5,-474.4264C3984.5,-474.4264 3878.5,-474.4264 3878.5,-474.4264 3872.5,-474.4264 3866.5,-468.4264 3866.5,-462.4264 3866.5,-462.4264 3866.5,-450.4264 3866.5,-450.4264 3866.5,-444.4264 3872.5,-438.4264 3878.5,-438.4264 3878.5,-438.4264 3984.5,-438.4264 3984.5,-438.4264 3990.5,-438.4264 3996.5,-444.4264 3996.5,-450.4264 3996.5,-450.4264 3996.5,-462.4264 3996.5,-462.4264 3996.5,-468.4264 3990.5,-474.4264 3984.5,-474.4264"/>
+<text text-anchor="middle" x="3931.5" y="-451.4264" font-family="Times,serif" font-size="20.00" fill="#000000">luzzi-reloaded</text>
+</a>
+</g>
+</g>
+<!-- OC1595B&#45;&gt;OC16345 -->
+<g id="edge46" class="edge">
+<title>OC1595B-&gt;OC16345</title>
+<path fill="none" stroke="#000000" d="M4001.0322,-510.2578C3989.4673,-501.3043 3975.3596,-490.3822 3962.8817,-480.7219"/>
+<polygon fill="#000000" stroke="#000000" points="3965.0102,-477.9435 3954.9603,-474.5892 3960.725,-483.4785 3965.0102,-477.9435"/>
+</g>
+<!-- OC17E16 -->
+<g id="node70" class="node">
+<title>OC17E16</title>
+<g id="a_node70"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17E16" xlink:title="OC17E16&#10;Kettenreaktion (Skorzak) - Stolpersteine?&#10;2024-03-08&#10;Virtual&#10;Available&#10;1 found">
+<path fill="#ec66cd" stroke="#000000" d="M4028.5,-180C4028.5,-180 3970.5,-180 3970.5,-180 3964.5,-180 3958.5,-174 3958.5,-168 3958.5,-168 3958.5,-156 3958.5,-156 3958.5,-150 3964.5,-144 3970.5,-144 3970.5,-144 4028.5,-144 4028.5,-144 4034.5,-144 4040.5,-150 4040.5,-156 4040.5,-156 4040.5,-168 4040.5,-168 4040.5,-174 4034.5,-180 4028.5,-180"/>
+<text text-anchor="middle" x="3999.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">Skorzak</text>
+</a>
+</g>
+</g>
+<!-- OC1595B&#45;&gt;OC17E16 -->
+<g id="edge66" class="edge">
+<title>OC1595B-&gt;OC17E16</title>
+<path fill="none" stroke="#000000" d="M4024.5,-510.2957C4024.5,-482.5111 4024.5,-427.7285 4024.5,-381.2132 4024.5,-381.2132 4024.5,-381.2132 4024.5,-306 4024.5,-265.0964 4014.587,-218.6076 4007.2454,-189.7868"/>
+<polygon fill="#000000" stroke="#000000" points="4010.6037,-188.7952 4004.68,-180.0111 4003.833,-190.572 4010.6037,-188.7952"/>
+</g>
+<!-- OC18A81 -->
+<g id="node107" class="node">
+<title>OC18A81</title>
+<g id="a_node107"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC18A81" xlink:title="OC18A81&#10;Kettenreaktion (luzzi-reloaded) - Telfer Fasnachtsbrunnen&#10;2026-01-31&#10;Virtual&#10;Available&#10;0 founds">
+<path fill="#ec66cd" stroke="#000000" d="M4108.5,-36C4108.5,-36 4002.5,-36 4002.5,-36 3996.5,-36 3990.5,-30 3990.5,-24 3990.5,-24 3990.5,-12 3990.5,-12 3990.5,-6 3996.5,0 4002.5,0 4002.5,0 4108.5,0 4108.5,0 4114.5,0 4120.5,-6 4120.5,-12 4120.5,-12 4120.5,-24 4120.5,-24 4120.5,-30 4114.5,-36 4108.5,-36"/>
+<text text-anchor="middle" x="4055.5" y="-13" font-family="Times,serif" font-size="20.00" fill="#000000">luzzi-reloaded</text>
+</a>
+</g>
+</g>
+<!-- OC1595B&#45;&gt;OC18A81 -->
+<g id="edge104" class="edge">
+<title>OC1595B-&gt;OC18A81</title>
+<path fill="none" stroke="#000000" d="M4033.6168,-510.3559C4046.5047,-483.0942 4068.5,-429.495 4068.5,-381.2132 4068.5,-381.2132 4068.5,-381.2132 4068.5,-162 4068.5,-121.7128 4063.3903,-75.3414 4059.5779,-46.3495"/>
+<polygon fill="#000000" stroke="#000000" points="4063.0053,-45.5772 4058.1936,-36.138 4056.0687,-46.5175 4063.0053,-45.5772"/>
+</g>
+<!-- OC18CE8 -->
+<g id="node112" class="node">
+<title>OC18CE8</title>
+<g id="a_node112"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC18CE8" xlink:title="OC18CE8&#10;Kettenreaktion (SAlberaler) - Salinenpark Traunstein&#10;2026-05-10&#10;Virtual&#10;Available&#10;1 found">
+<path fill="#ec66cd" stroke="#000000" d="M4230,-36C4230,-36 4151,-36 4151,-36 4145,-36 4139,-30 4139,-24 4139,-24 4139,-12 4139,-12 4139,-6 4145,0 4151,0 4151,0 4230,0 4230,0 4236,0 4242,-6 4242,-12 4242,-12 4242,-24 4242,-24 4242,-30 4236,-36 4230,-36"/>
+<text text-anchor="middle" x="4190.5" y="-13" font-family="Times,serif" font-size="20.00" fill="#000000">SAlberaler</text>
+</a>
+</g>
+</g>
+<!-- OC1595B&#45;&gt;OC18CE8 -->
+<g id="edge108" class="edge">
+<title>OC1595B-&gt;OC18CE8</title>
+<path fill="none" stroke="#000000" d="M4042.6985,-510.2579C4066.8563,-484.1176 4106.5,-433.2876 4106.5,-381.2132 4106.5,-381.2132 4106.5,-381.2132 4106.5,-162 4106.5,-115.3742 4139.7643,-70.406 4164.4272,-43.4732"/>
+<polygon fill="#000000" stroke="#000000" points="4167.1229,-45.7162 4171.4391,-36.0404 4162.031,-40.9127 4167.1229,-45.7162"/>
+</g>
+<!-- 2021 -->
+<g id="node50" class="node">
+<title>2021</title>
+<text text-anchor="middle" x="32.5" y="-375.0132" font-family="Times,serif" font-size="24.00" fill="#000000">2021</text>
+</g>
+<!-- 2020&#45;&gt;2021 -->
+<g id="edge48" class="edge">
+<title>2020-&gt;2021</title>
+<path fill="none" stroke="#000000" d="M32.5,-438.2194C32.5,-426.394 32.5,-411.0444 32.5,-399.2526"/>
+</g>
+<!-- OC15DDA -->
+<g id="node57" class="node">
+<title>OC15DDA</title>
+<g id="a_node57"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC15DDA" xlink:title="OC15DDA&#10;Kettenreaktion (andrybak)&#10;2022-10-22&#10;Traditional&#10;Temporarily unavailable&#10;4 founds">
+<path fill="#469b37" stroke="#ffa500" stroke-width="5" d="M3761.5,-324C3761.5,-324 3695.5,-324 3695.5,-324 3689.5,-324 3683.5,-318 3683.5,-312 3683.5,-312 3683.5,-300 3683.5,-300 3683.5,-294 3689.5,-288 3695.5,-288 3695.5,-288 3761.5,-288 3761.5,-288 3767.5,-288 3773.5,-294 3773.5,-300 3773.5,-300 3773.5,-312 3773.5,-312 3773.5,-318 3767.5,-324 3761.5,-324"/>
+<text text-anchor="middle" x="3728.5" y="-301" font-family="Times,serif" font-size="20.00" fill="#000000">andrybak</text>
+</a>
+</g>
+</g>
+<!-- OC16134&#45;&gt;OC15DDA -->
+<g id="edge53" class="edge">
+<title>OC16134-&gt;OC15DDA</title>
+<path fill="none" stroke="#000000" d="M3728.5,-438.2815C3728.5,-412.4182 3728.5,-364.7148 3728.5,-334.2157"/>
+<polygon fill="#000000" stroke="#000000" points="3732.0001,-334.2093 3728.5,-324.2093 3725.0001,-334.2093 3732.0001,-334.2093"/>
+</g>
+<!-- OC17E4E -->
+<g id="node71" class="node">
+<title>OC17E4E</title>
+<g id="a_node71"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17E4E" xlink:title="OC17E4E&#10;Kettenreaktion (werla)&#10;2024-03-19&#10;Virtual&#10;Available&#10;6 founds">
+<path fill="#ec66cd" stroke="#000000" d="M3640,-180C3640,-180 3603,-180 3603,-180 3597,-180 3591,-174 3591,-168 3591,-168 3591,-156 3591,-156 3591,-150 3597,-144 3603,-144 3603,-144 3640,-144 3640,-144 3646,-144 3652,-150 3652,-156 3652,-156 3652,-168 3652,-168 3652,-174 3646,-180 3640,-180"/>
+<text text-anchor="middle" x="3621.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">werla</text>
+</a>
+</g>
+</g>
+<!-- OC16134&#45;&gt;OC17E4E -->
+<g id="edge67" class="edge">
+<title>OC16134-&gt;OC17E4E</title>
+<path fill="none" stroke="#000000" d="M3720.5716,-438.1635C3709.6578,-412.7687 3689.6389,-365.2569 3674.5,-324 3657.391,-277.374 3639.935,-222.2535 3629.9408,-189.8176"/>
+<polygon fill="#000000" stroke="#000000" points="3633.246,-188.6575 3626.9681,-180.123 3626.5536,-190.7098 3633.246,-188.6575"/>
+</g>
+<!-- 2022 -->
+<g id="node56" class="node">
+<title>2022</title>
+<text text-anchor="middle" x="32.5" y="-299.8" font-family="Times,serif" font-size="24.00" fill="#000000">2022</text>
+</g>
+<!-- 2021&#45;&gt;2022 -->
+<g id="edge52" class="edge">
+<title>2021-&gt;2022</title>
+<path fill="none" stroke="#000000" d="M32.5,-363.0062C32.5,-351.1808 32.5,-335.8312 32.5,-324.0393"/>
+</g>
+<!-- OC1693C -->
+<g id="node51" class="node">
+<title>OC1693C</title>
+<g id="a_node51"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC1693C" xlink:title="OC1693C&#10;Kettenreaktion (TeamPuck)&#10;2021-03-01&#10;Virtual&#10;Available&#10;9 founds">
+<path fill="#ec66cd" stroke="#000000" d="M4576.5,-399.2132C4576.5,-399.2132 4498.5,-399.2132 4498.5,-399.2132 4492.5,-399.2132 4486.5,-393.2132 4486.5,-387.2132 4486.5,-387.2132 4486.5,-375.2132 4486.5,-375.2132 4486.5,-369.2132 4492.5,-363.2132 4498.5,-363.2132 4498.5,-363.2132 4576.5,-363.2132 4576.5,-363.2132 4582.5,-363.2132 4588.5,-369.2132 4588.5,-375.2132 4588.5,-375.2132 4588.5,-387.2132 4588.5,-387.2132 4588.5,-393.2132 4582.5,-399.2132 4576.5,-399.2132"/>
+<text text-anchor="middle" x="4537.5" y="-376.2132" font-family="Times,serif" font-size="20.00" fill="#000000">TeamPuck</text>
+</a>
+</g>
+</g>
+<!-- OC17FA1 -->
+<g id="node93" class="node">
+<title>OC17FA1</title>
+<g id="a_node93"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17FA1" xlink:title="OC17FA1&#10;Kettenreaktion (indi37)&#10;2024-05-21&#10;Virtual&#10;Available&#10;4 founds">
+<path fill="#ec66cd" stroke="#000000" d="M4516.5,-180C4516.5,-180 4474.5,-180 4474.5,-180 4468.5,-180 4462.5,-174 4462.5,-168 4462.5,-168 4462.5,-156 4462.5,-156 4462.5,-150 4468.5,-144 4474.5,-144 4474.5,-144 4516.5,-144 4516.5,-144 4522.5,-144 4528.5,-150 4528.5,-156 4528.5,-156 4528.5,-168 4528.5,-168 4528.5,-174 4522.5,-180 4516.5,-180"/>
+<text text-anchor="middle" x="4495.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">indi37</text>
+</a>
+</g>
+</g>
+<!-- OC1693C&#45;&gt;OC17FA1 -->
+<g id="edge89" class="edge">
+<title>OC1693C-&gt;OC17FA1</title>
+<path fill="none" stroke="#000000" d="M4533.9913,-362.9003C4526.654,-324.6039 4509.6462,-235.8341 4500.9033,-190.2016"/>
+<polygon fill="#000000" stroke="#000000" points="4504.2884,-189.2694 4498.9691,-180.1067 4497.4135,-190.5867 4504.2884,-189.2694"/>
+</g>
+<!-- OC18021 -->
+<g id="node95" class="node">
+<title>OC18021</title>
+<g id="a_node95"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC18021" xlink:title="OC18021&#10;Kettenreaktion (indi37)&#10;2024-06-18&#10;Traditional&#10;Available&#10;4 founds">
+<path fill="#469b37" stroke="#000000" d="M4600.5,-180C4600.5,-180 4558.5,-180 4558.5,-180 4552.5,-180 4546.5,-174 4546.5,-168 4546.5,-168 4546.5,-156 4546.5,-156 4546.5,-150 4552.5,-144 4558.5,-144 4558.5,-144 4600.5,-144 4600.5,-144 4606.5,-144 4612.5,-150 4612.5,-156 4612.5,-156 4612.5,-168 4612.5,-168 4612.5,-174 4606.5,-180 4600.5,-180"/>
+<text text-anchor="middle" x="4579.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">indi37</text>
+</a>
+</g>
+</g>
+<!-- OC1693C&#45;&gt;OC18021 -->
+<g id="edge91" class="edge">
+<title>OC1693C-&gt;OC18021</title>
+<path fill="none" stroke="#000000" d="M4541.0087,-362.9003C4548.346,-324.6039 4565.3538,-235.8341 4574.0967,-190.2016"/>
+<polygon fill="#000000" stroke="#000000" points="4577.5865,-190.5867 4576.0309,-180.1067 4570.7116,-189.2694 4577.5865,-190.5867"/>
+</g>
+<!-- OC16B00 -->
+<g id="node53" class="node">
+<title>OC16B00</title>
+<g id="a_node53"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC16B00" xlink:title="OC16B00&#10;Kettenreaktion (hypnotic-DD) - Safari: Kettenstagnation&#10;2021-04-26&#10;Virtual&#10;Available&#10;2 founds">
+<ellipse fill="#ec66cd" stroke="#000000" cx="277.5" cy="-381.2132" rx="84.7059" ry="21.4286"/>
+<text text-anchor="middle" x="277.5" y="-376.2132" font-family="Times,serif" font-size="20.00" fill="#000000">hypnotic-DD</text>
+</a>
+</g>
+</g>
+<!-- OC16AC8&#45;&gt;OC16B00 -->
+<g id="edge50" class="edge">
+<title>OC16AC8-&gt;OC16B00</title>
+<path fill="none" stroke="#000000" d="M174.4805,-381.2132C177.1214,-381.2132 179.7622,-381.2132 182.4031,-381.2132"/>
+<polygon fill="#000000" stroke="#000000" points="182.5894,-384.7133 192.5894,-381.2132 182.5893,-377.7133 182.5894,-384.7133"/>
+</g>
+<!-- OC1893D -->
+<g id="node55" class="node">
+<title>OC1893D</title>
+<g id="a_node55"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC1893D" xlink:title="OC1893D&#10;Kettenreaktion (Lennart&#128020;) &#9644; Dino 3&#10;2021-11-08&#10;Traditional&#10;Available&#10;2 founds">
+<path fill="#469b37" stroke="#000000" d="M3984,-399.2132C3984,-399.2132 3877,-399.2132 3877,-399.2132 3871,-399.2132 3865,-393.2132 3865,-387.2132 3865,-387.2132 3865,-375.2132 3865,-375.2132 3865,-369.2132 3871,-363.2132 3877,-363.2132 3877,-363.2132 3984,-363.2132 3984,-363.2132 3990,-363.2132 3996,-369.2132 3996,-375.2132 3996,-375.2132 3996,-387.2132 3996,-387.2132 3996,-393.2132 3990,-399.2132 3984,-399.2132"/>
+<text text-anchor="middle" x="3930.5" y="-376.2132" font-family="Times,serif" font-size="20.00" fill="#000000">Lennart_Huhn</text>
+</a>
+</g>
+</g>
+<!-- 2023 -->
+<g id="node62" class="node">
+<title>2023</title>
+<text text-anchor="middle" x="32.5" y="-227.8" font-family="Times,serif" font-size="24.00" fill="#000000">2023</text>
+</g>
+<!-- 2022&#45;&gt;2023 -->
+<g id="edge58" class="edge">
+<title>2022-&gt;2023</title>
+<path fill="none" stroke="#000000" d="M32.5,-287.8314C32.5,-277 32.5,-263.2876 32.5,-252.4133"/>
+</g>
+<!-- OC174C0 -->
+<g id="node60" class="node">
+<title>OC174C0</title>
+<g id="a_node60"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC174C0" xlink:title="OC174C0&#10;Kettenreaktion (7eter)&#10;2022-08-30&#10;Traditional&#10;Archived&#10;1 found">
+<path fill="#469b37" stroke="#ff0000" stroke-width="5" d="M4268.5,-324C4268.5,-324 4236.5,-324 4236.5,-324 4230.5,-324 4224.5,-318 4224.5,-312 4224.5,-312 4224.5,-300 4224.5,-300 4224.5,-294 4230.5,-288 4236.5,-288 4236.5,-288 4268.5,-288 4268.5,-288 4274.5,-288 4280.5,-294 4280.5,-300 4280.5,-300 4280.5,-312 4280.5,-312 4280.5,-318 4274.5,-324 4268.5,-324"/>
+<text text-anchor="middle" x="4252.5" y="-301" font-family="Times,serif" font-size="20.00" fill="#000000">7eter</text>
+</a>
+</g>
+</g>
+<!-- OC17496&#45;&gt;OC174C0 -->
+<g id="edge56" class="edge">
+<title>OC17496-&gt;OC174C0</title>
+<path fill="none" stroke="#000000" d="M4206.0547,-306C4208.7005,-306 4211.3463,-306 4213.9921,-306"/>
+<polygon fill="#000000" stroke="#000000" points="4214.1974,-309.5001 4224.1974,-306 4214.1974,-302.5001 4214.1974,-309.5001"/>
+</g>
+<!-- OC1758A -->
+<g id="node61" class="node">
+<title>OC1758A</title>
+<g id="a_node61"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC1758A" xlink:title="OC1758A&#10;Kettenreaktion (otterbein)&#10;2022-10-22&#10;Traditional&#10;Available&#10;3 founds">
+<path fill="#469b37" stroke="#000000" d="M4372.5,-324C4372.5,-324 4310.5,-324 4310.5,-324 4304.5,-324 4298.5,-318 4298.5,-312 4298.5,-312 4298.5,-300 4298.5,-300 4298.5,-294 4304.5,-288 4310.5,-288 4310.5,-288 4372.5,-288 4372.5,-288 4378.5,-288 4384.5,-294 4384.5,-300 4384.5,-300 4384.5,-312 4384.5,-312 4384.5,-318 4378.5,-324 4372.5,-324"/>
+<text text-anchor="middle" x="4341.5" y="-301" font-family="Times,serif" font-size="20.00" fill="#000000">otterbein</text>
+</a>
+</g>
+</g>
+<!-- OC174C0&#45;&gt;OC1758A -->
+<g id="edge57" class="edge">
+<title>OC174C0-&gt;OC1758A</title>
+<path fill="none" stroke="#000000" d="M4280.6602,-306C4283.1333,-306 4285.6064,-306 4288.0795,-306"/>
+<polygon fill="#000000" stroke="#000000" points="4288.2467,-309.5001 4298.2467,-306 4288.2466,-302.5001 4288.2467,-309.5001"/>
+</g>
+<!-- 2024 -->
+<g id="node68" class="node">
+<title>2024</title>
+<text text-anchor="middle" x="32.5" y="-155.8" font-family="Times,serif" font-size="24.00" fill="#000000">2024</text>
+</g>
+<!-- 2023&#45;&gt;2024 -->
+<g id="edge64" class="edge">
+<title>2023-&gt;2024</title>
+<path fill="none" stroke="#000000" d="M32.5,-215.8314C32.5,-205 32.5,-191.2876 32.5,-180.4133"/>
+</g>
+<!-- OC178A4 -->
+<g id="node65" class="node">
+<title>OC178A4</title>
+<g id="a_node65"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC178A4" xlink:title="OC178A4&#10;Kettenreaktion (SIR_Wanzelot)&#10;2023-04-04&#10;Traditional&#10;Available&#10;2 founds">
+<path fill="#469b37" stroke="#000000" d="M3890.5,-252C3890.5,-252 3780.5,-252 3780.5,-252 3774.5,-252 3768.5,-246 3768.5,-240 3768.5,-240 3768.5,-228 3768.5,-228 3768.5,-222 3774.5,-216 3780.5,-216 3780.5,-216 3890.5,-216 3890.5,-216 3896.5,-216 3902.5,-222 3902.5,-228 3902.5,-228 3902.5,-240 3902.5,-240 3902.5,-246 3896.5,-252 3890.5,-252"/>
+<text text-anchor="middle" x="3835.5" y="-229" font-family="Times,serif" font-size="20.00" fill="#000000">SIR_Wanzelot</text>
+</a>
+</g>
+</g>
+<!-- OC1760D&#45;&gt;OC178A4 -->
+<g id="edge61" class="edge">
+<title>OC1760D-&gt;OC178A4</title>
+<path fill="none" stroke="#000000" d="M3750.1875,-234C3752.8119,-234 3755.4362,-234 3758.0606,-234"/>
+<polygon fill="#000000" stroke="#000000" points="3758.1831,-237.5001 3768.1831,-234 3758.1831,-230.5001 3758.1831,-237.5001"/>
+</g>
+<!-- OC1816B -->
+<g id="node98" class="node">
+<title>OC1816B</title>
+<g id="a_node98"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC1816B" xlink:title="OC1816B&#10;Kettenreaktion (eshunter)&#10;2024-10-06&#10;Traditional&#10;Available&#10;2 founds">
+<path fill="#469b37" stroke="#000000" d="M3780,-180C3780,-180 3721,-180 3721,-180 3715,-180 3709,-174 3709,-168 3709,-168 3709,-156 3709,-156 3709,-150 3715,-144 3721,-144 3721,-144 3780,-144 3780,-144 3786,-144 3792,-150 3792,-156 3792,-156 3792,-168 3792,-168 3792,-174 3786,-180 3780,-180"/>
+<text text-anchor="middle" x="3750.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">eshunter</text>
+</a>
+</g>
+</g>
+<!-- OC1760D&#45;&gt;OC1816B -->
+<g id="edge94" class="edge">
+<title>OC1760D-&gt;OC1816B</title>
+<path fill="none" stroke="#000000" d="M3716.8554,-215.8314C3721.9326,-207.7079 3728.0227,-197.9637 3733.6176,-189.0118"/>
+<polygon fill="#000000" stroke="#000000" points="3736.6597,-190.7483 3738.9917,-180.4133 3730.7237,-187.0383 3736.6597,-190.7483"/>
+</g>
+<!-- OC1867B -->
+<g id="node100" class="node">
+<title>OC1867B</title>
+<g id="a_node100"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC1867B" xlink:title="OC1867B&#10;Kettenreaktion (+PlusM)&#10;2025-07-01&#10;Traditional&#10;Available&#10;4 founds">
+<path fill="#469b37" stroke="#000000" d="M3649.5,-108C3649.5,-108 3595.5,-108 3595.5,-108 3589.5,-108 3583.5,-102 3583.5,-96 3583.5,-96 3583.5,-84 3583.5,-84 3583.5,-78 3589.5,-72 3595.5,-72 3595.5,-72 3649.5,-72 3649.5,-72 3655.5,-72 3661.5,-78 3661.5,-84 3661.5,-84 3661.5,-96 3661.5,-96 3661.5,-102 3655.5,-108 3649.5,-108"/>
+<text text-anchor="middle" x="3622.5" y="-85" font-family="Times,serif" font-size="20.00" fill="#000000">+plusM</text>
+</a>
+</g>
+</g>
+<!-- OC1760D&#45;&gt;OC1867B -->
+<g id="edge96" class="edge">
+<title>OC1760D-&gt;OC1867B</title>
+<path fill="none" stroke="#000000" d="M3697.4667,-215.9924C3689.0027,-197.5181 3674.9224,-168.1462 3660.5,-144 3654.9449,-134.6996 3648.313,-124.9072 3642.1562,-116.2534"/>
+<polygon fill="#000000" stroke="#000000" points="3644.9118,-114.091 3636.2153,-108.0395 3639.2399,-118.1934 3644.9118,-114.091"/>
+</g>
+<!-- OC17D50 -->
+<g id="node69" class="node">
+<title>OC17D50</title>
+<g id="a_node69"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17D50" xlink:title="OC17D50&#10;Kettenreaktion (Globetrottels)&#10;2024-01-02&#10;Virtual&#10;Available&#10;6 founds">
+<path fill="#ec66cd" stroke="#000000" d="M983,-180C983,-180 888,-180 888,-180 882,-180 876,-174 876,-168 876,-168 876,-156 876,-156 876,-150 882,-144 888,-144 888,-144 983,-144 983,-144 989,-144 995,-150 995,-156 995,-156 995,-168 995,-168 995,-174 989,-180 983,-180"/>
+<text text-anchor="middle" x="935.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">Globetrottels</text>
+</a>
+</g>
+</g>
+<!-- OC17CCB&#45;&gt;OC17D50 -->
+<g id="edge65" class="edge">
+<title>OC17CCB-&gt;OC17D50</title>
+<path fill="none" stroke="#000000" d="M935.5,-215.8314C935.5,-208.131 935.5,-198.9743 935.5,-190.4166"/>
+<polygon fill="#000000" stroke="#000000" points="939.0001,-190.4132 935.5,-180.4133 932.0001,-190.4133 939.0001,-190.4132"/>
+</g>
+<!-- OC1881D -->
+<g id="node103" class="node">
+<title>OC1881D</title>
+<g id="a_node103"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC1881D" xlink:title="OC1881D&#10;Kettenreaktion (Moose223)&#10;2025-09-20&#10;Virtual&#10;Available&#10;2 founds">
+<path fill="#ec66cd" stroke="#000000" d="M885.5,-108C885.5,-108 809.5,-108 809.5,-108 803.5,-108 797.5,-102 797.5,-96 797.5,-96 797.5,-84 797.5,-84 797.5,-78 803.5,-72 809.5,-72 809.5,-72 885.5,-72 885.5,-72 891.5,-72 897.5,-78 897.5,-84 897.5,-84 897.5,-96 897.5,-96 897.5,-102 891.5,-108 885.5,-108"/>
+<text text-anchor="middle" x="847.5" y="-85" font-family="Times,serif" font-size="20.00" fill="#000000">Moose223</text>
+</a>
+</g>
+</g>
+<!-- OC17CCB&#45;&gt;OC1881D -->
+<g id="edge99" class="edge">
+<title>OC17CCB-&gt;OC1881D</title>
+<path fill="none" stroke="#000000" d="M903.4748,-215.9304C890.1022,-206.8179 875.5927,-194.5872 866.5,-180 854.9358,-161.4479 850.3063,-137.0014 848.5017,-118.2695"/>
+<polygon fill="#000000" stroke="#000000" points="851.9889,-117.9666 847.749,-108.2571 845.0086,-118.4914 851.9889,-117.9666"/>
+</g>
+<!-- 2025 -->
+<g id="node99" class="node">
+<title>2025</title>
+<text text-anchor="middle" x="32.5" y="-83.8" font-family="Times,serif" font-size="24.00" fill="#000000">2025</text>
+</g>
+<!-- 2024&#45;&gt;2025 -->
+<g id="edge95" class="edge">
+<title>2024-&gt;2025</title>
+<path fill="none" stroke="#000000" d="M32.5,-143.8314C32.5,-133 32.5,-119.2876 32.5,-108.4133"/>
+</g>
+<!-- OC19209 -->
+<g id="node117" class="node">
+<title>OC19209</title>
+<g id="a_node117"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC19209" xlink:title="OC19209&#10;Kettenreaktion (NevermindMe)&#10;2026-10-15&#10;Virtual&#10;Available&#10;0 founds">
+<path fill="#ec66cd" stroke="#000000" d="M3442,-36C3442,-36 3333,-36 3333,-36 3327,-36 3321,-30 3321,-24 3321,-24 3321,-12 3321,-12 3321,-6 3327,0 3333,0 3333,0 3442,0 3442,0 3448,0 3454,-6 3454,-12 3454,-12 3454,-24 3454,-24 3454,-30 3448,-36 3442,-36"/>
+<text text-anchor="middle" x="3387.5" y="-13" font-family="Times,serif" font-size="20.00" fill="#000000">NevermindMe</text>
+</a>
+</g>
+</g>
+<!-- OC17E4E&#45;&gt;OC19209 -->
+<g id="edge113" class="edge">
+<title>OC17E4E-&gt;OC19209</title>
+<path fill="none" stroke="#000000" d="M3591.8637,-143.7623C3549.5781,-117.7404 3471.9201,-69.9508 3425.4699,-41.3661"/>
+<polygon fill="#000000" stroke="#000000" points="3427.2466,-38.3498 3416.8956,-36.0896 3423.5779,-44.3114 3427.2466,-38.3498"/>
+</g>
+<!-- OC17EBF -->
+<g id="node73" class="node">
+<title>OC17EBF</title>
+<g id="a_node73"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17EBF" xlink:title="OC17EBF&#10;Kettenreaktion (felix2011)&#10;2024-04-01&#10;Virtual&#10;Available&#10;6 founds">
+<path fill="#ec66cd" stroke="#000000" d="M1174.5,-180C1174.5,-180 1106.5,-180 1106.5,-180 1100.5,-180 1094.5,-174 1094.5,-168 1094.5,-168 1094.5,-156 1094.5,-156 1094.5,-150 1100.5,-144 1106.5,-144 1106.5,-144 1174.5,-144 1174.5,-144 1180.5,-144 1186.5,-150 1186.5,-156 1186.5,-156 1186.5,-168 1186.5,-168 1186.5,-174 1180.5,-180 1174.5,-180"/>
+<text text-anchor="middle" x="1140.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">felix2011</text>
+</a>
+</g>
+</g>
+<!-- OC17E9C&#45;&gt;OC17EBF -->
+<g id="edge69" class="edge">
+<title>OC17E9C-&gt;OC17EBF</title>
+<path fill="none" stroke="#000000" d="M1076.375,-162C1079.0051,-162 1081.6353,-162 1084.2654,-162"/>
+<polygon fill="#000000" stroke="#000000" points="1084.4102,-165.5001 1094.4102,-162 1084.4101,-158.5001 1084.4102,-165.5001"/>
+</g>
+<!-- OC17EC0 -->
+<g id="node74" class="node">
+<title>OC17EC0</title>
+<g id="a_node74"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17EC0" xlink:title="OC17EC0&#10;Kettenreaktion (DreamTeam-EM)&#10;2024-04-01&#10;Virtual&#10;Available&#10;5 founds">
+<path fill="#ec66cd" stroke="#000000" d="M2942.5,-180C2942.5,-180 2812.5,-180 2812.5,-180 2806.5,-180 2800.5,-174 2800.5,-168 2800.5,-168 2800.5,-156 2800.5,-156 2800.5,-150 2806.5,-144 2812.5,-144 2812.5,-144 2942.5,-144 2942.5,-144 2948.5,-144 2954.5,-150 2954.5,-156 2954.5,-156 2954.5,-168 2954.5,-168 2954.5,-174 2948.5,-180 2942.5,-180"/>
+<text text-anchor="middle" x="2877.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">DreamTeam-EM</text>
+</a>
+</g>
+</g>
+<!-- OC17E9C&#45;&gt;OC17EC0 -->
+<g id="edge70" class="edge">
+<title>OC17E9C-&gt;OC17EC0</title>
+<path fill="none" stroke="#000000" d="M1063.812,-180.2475C1072.4957,-187.2335 1083.302,-194.3881 1094.5,-198 1183.75,-226.7873 2690.2561,-214.8917 2782.5,-198 2798.2971,-195.1072 2814.8752,-189.7179 2829.6802,-183.974"/>
+<polygon fill="#000000" stroke="#000000" points="2831.1577,-187.1522 2839.1271,-180.1708 2828.5435,-180.6587 2831.1577,-187.1522"/>
+</g>
+<!-- OC17EC3 -->
+<g id="node75" class="node">
+<title>OC17EC3</title>
+<g id="a_node75"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17EC3" xlink:title="OC17EC3&#10;Kettenreaktion (Der Weg zum Erebor)Buchholz&#10;2024-04-02&#10;Traditional&#10;Available&#10;7 founds">
+<path fill="#469b37" stroke="#000000" d="M1726.5,-180C1726.5,-180 1562.5,-180 1562.5,-180 1556.5,-180 1550.5,-174 1550.5,-168 1550.5,-168 1550.5,-156 1550.5,-156 1550.5,-150 1556.5,-144 1562.5,-144 1562.5,-144 1726.5,-144 1726.5,-144 1732.5,-144 1738.5,-150 1738.5,-156 1738.5,-156 1738.5,-168 1738.5,-168 1738.5,-174 1732.5,-180 1726.5,-180"/>
+<text text-anchor="middle" x="1644.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">Der Weg zum Erebor</text>
+</a>
+</g>
+</g>
+<!-- OC17EBF&#45;&gt;OC17EC3 -->
+<g id="edge71" class="edge">
+<title>OC17EBF-&gt;OC17EC3</title>
+<path fill="none" stroke="#000000" d="M1165.6628,-180.1137C1176.961,-187.1698 1190.8112,-194.4142 1204.5,-198 1275.0099,-216.4701 1460.4906,-209.2885 1532.5,-198 1551.4829,-195.0242 1571.6393,-189.3737 1589.5431,-183.4163"/>
+<polygon fill="#000000" stroke="#000000" points="1590.9136,-186.6464 1599.2362,-180.0901 1588.6415,-180.0254 1590.9136,-186.6464"/>
+</g>
+<!-- OC17EE0 -->
+<g id="node78" class="node">
+<title>OC17EE0</title>
+<g id="a_node78"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17EE0" xlink:title="OC17EE0&#10;Kettenreaktion (Der Weg zum Erebor) Hervest-Dorsten&#10;2024-04-08&#10;Virtual&#10;Available&#10;2 founds">
+<path fill="#ec66cd" stroke="#000000" d="M1520.5,-180C1520.5,-180 1356.5,-180 1356.5,-180 1350.5,-180 1344.5,-174 1344.5,-168 1344.5,-168 1344.5,-156 1344.5,-156 1344.5,-150 1350.5,-144 1356.5,-144 1356.5,-144 1520.5,-144 1520.5,-144 1526.5,-144 1532.5,-150 1532.5,-156 1532.5,-156 1532.5,-168 1532.5,-168 1532.5,-174 1526.5,-180 1520.5,-180"/>
+<text text-anchor="middle" x="1438.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">Der Weg zum Erebor</text>
+</a>
+</g>
+</g>
+<!-- OC17EBF&#45;&gt;OC17EE0 -->
+<g id="edge74" class="edge">
+<title>OC17EBF-&gt;OC17EE0</title>
+<path fill="none" stroke="#000000" d="M1165.6628,-180.1137C1176.961,-187.1698 1190.8112,-194.4142 1204.5,-198 1256.9525,-211.74 1272.932,-206.3976 1326.5,-198 1345.4829,-195.0242 1365.6393,-189.3737 1383.5431,-183.4163"/>
+<polygon fill="#000000" stroke="#000000" points="1384.9136,-186.6464 1393.2362,-180.0901 1382.6415,-180.0254 1384.9136,-186.6464"/>
+</g>
+<!-- OC17EF1 -->
+<g id="node81" class="node">
+<title>OC17EF1</title>
+<g id="a_node81"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17EF1" xlink:title="OC17EF1&#10;Kettenreaktion (LimpingTom)&#10;2024-04-09&#10;Virtual&#10;Available&#10;4 founds">
+<path fill="#ec66cd" stroke="#000000" d="M1314.5,-180C1314.5,-180 1216.5,-180 1216.5,-180 1210.5,-180 1204.5,-174 1204.5,-168 1204.5,-168 1204.5,-156 1204.5,-156 1204.5,-150 1210.5,-144 1216.5,-144 1216.5,-144 1314.5,-144 1314.5,-144 1320.5,-144 1326.5,-150 1326.5,-156 1326.5,-156 1326.5,-168 1326.5,-168 1326.5,-174 1320.5,-180 1314.5,-180"/>
+<text text-anchor="middle" x="1265.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">LimpingTom</text>
+</a>
+</g>
+</g>
+<!-- OC17EBF&#45;&gt;OC17EF1 -->
+<g id="edge77" class="edge">
+<title>OC17EBF-&gt;OC17EF1</title>
+<path fill="none" stroke="#000000" d="M1186.8867,-162C1189.3482,-162 1191.8096,-162 1194.2711,-162"/>
+<polygon fill="#000000" stroke="#000000" points="1194.3905,-165.5001 1204.3905,-162 1194.3904,-158.5001 1194.3905,-165.5001"/>
+</g>
+<!-- OC17F1A -->
+<g id="node83" class="node">
+<title>OC17F1A</title>
+<g id="a_node83"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17F1A" xlink:title="OC17F1A&#10;Kettenreaktion (LimpingTom)&#10;2024-04-20&#10;Virtual&#10;Available&#10;3 founds">
+<path fill="#ec66cd" stroke="#000000" d="M2770.5,-180C2770.5,-180 2672.5,-180 2672.5,-180 2666.5,-180 2660.5,-174 2660.5,-168 2660.5,-168 2660.5,-156 2660.5,-156 2660.5,-150 2666.5,-144 2672.5,-144 2672.5,-144 2770.5,-144 2770.5,-144 2776.5,-144 2782.5,-150 2782.5,-156 2782.5,-156 2782.5,-168 2782.5,-168 2782.5,-174 2776.5,-180 2770.5,-180"/>
+<text text-anchor="middle" x="2721.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">LimpingTom</text>
+</a>
+</g>
+</g>
+<!-- OC17EBF&#45;&gt;OC17F1A -->
+<g id="edge79" class="edge">
+<title>OC17EBF-&gt;OC17F1A</title>
+<path fill="none" stroke="#000000" d="M1165.6628,-180.1137C1176.961,-187.1698 1190.8112,-194.4142 1204.5,-198 1281.7814,-218.244 2564.4299,-214.9497 2642.5,-198 2655.4006,-195.1992 2668.7211,-190.1009 2680.6641,-184.6051"/>
+<polygon fill="#000000" stroke="#000000" points="2682.4231,-187.6426 2689.9124,-180.1486 2679.3844,-181.3366 2682.4231,-187.6426"/>
+</g>
+<!-- OC17F3A -->
+<g id="node85" class="node">
+<title>OC17F3A</title>
+<g id="a_node85"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17F3A" xlink:title="OC17F3A&#10;Kettenreaktion (Der Weg zum Erebor) Lahr&#10;2024-04-28&#10;Virtual&#10;Available&#10;4 founds">
+<path fill="#ec66cd" stroke="#000000" d="M2344.5,-180C2344.5,-180 2180.5,-180 2180.5,-180 2174.5,-180 2168.5,-174 2168.5,-168 2168.5,-168 2168.5,-156 2168.5,-156 2168.5,-150 2174.5,-144 2180.5,-144 2180.5,-144 2344.5,-144 2344.5,-144 2350.5,-144 2356.5,-150 2356.5,-156 2356.5,-156 2356.5,-168 2356.5,-168 2356.5,-174 2350.5,-180 2344.5,-180"/>
+<text text-anchor="middle" x="2262.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">Der Weg zum Erebor</text>
+</a>
+</g>
+</g>
+<!-- OC17EBF&#45;&gt;OC17F3A -->
+<g id="edge81" class="edge">
+<title>OC17EBF-&gt;OC17F3A</title>
+<path fill="none" stroke="#000000" d="M1165.6628,-180.1137C1176.961,-187.1698 1190.8112,-194.4142 1204.5,-198 1306.1804,-224.6353 2046.6571,-214.2789 2150.5,-198 2169.4829,-195.0242 2189.6393,-189.3737 2207.5431,-183.4163"/>
+<polygon fill="#000000" stroke="#000000" points="2208.9136,-186.6464 2217.2362,-180.0901 2206.6415,-180.0254 2208.9136,-186.6464"/>
+</g>
+<!-- OC17F46 -->
+<g id="node87" class="node">
+<title>OC17F46</title>
+<g id="a_node87"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17F46" xlink:title="OC17F46&#10;Kettenreaktion Bad Bergzabern (Der Weg zum Erebor )&#10;2024-05-01&#10;Virtual&#10;Available&#10;4 founds">
+<path fill="#ec66cd" stroke="#000000" d="M2138.5,-180C2138.5,-180 1974.5,-180 1974.5,-180 1968.5,-180 1962.5,-174 1962.5,-168 1962.5,-168 1962.5,-156 1962.5,-156 1962.5,-150 1968.5,-144 1974.5,-144 1974.5,-144 2138.5,-144 2138.5,-144 2144.5,-144 2150.5,-150 2150.5,-156 2150.5,-156 2150.5,-168 2150.5,-168 2150.5,-174 2144.5,-180 2138.5,-180"/>
+<text text-anchor="middle" x="2056.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">Der Weg zum Erebor</text>
+</a>
+</g>
+</g>
+<!-- OC17EBF&#45;&gt;OC17F46 -->
+<g id="edge83" class="edge">
+<title>OC17EBF-&gt;OC17F46</title>
+<path fill="none" stroke="#000000" d="M1165.6628,-180.1137C1176.961,-187.1698 1190.8112,-194.4142 1204.5,-198 1284.0386,-218.8352 1863.2698,-210.734 1944.5,-198 1963.4829,-195.0242 1983.6393,-189.3737 2001.5431,-183.4163"/>
+<polygon fill="#000000" stroke="#000000" points="2002.9136,-186.6464 2011.2362,-180.0901 2000.6415,-180.0254 2002.9136,-186.6464"/>
+</g>
+<!-- OC17F5D -->
+<g id="node91" class="node">
+<title>OC17F5D</title>
+<g id="a_node91"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17F5D" xlink:title="OC17F5D&#10;Kettenreaktion Kandel (Der Weg zum Erebor )&#10;2024-05-09&#10;Virtual&#10;Available&#10;4 founds">
+<path fill="#ec66cd" stroke="#000000" d="M1932.5,-180C1932.5,-180 1768.5,-180 1768.5,-180 1762.5,-180 1756.5,-174 1756.5,-168 1756.5,-168 1756.5,-156 1756.5,-156 1756.5,-150 1762.5,-144 1768.5,-144 1768.5,-144 1932.5,-144 1932.5,-144 1938.5,-144 1944.5,-150 1944.5,-156 1944.5,-156 1944.5,-168 1944.5,-168 1944.5,-174 1938.5,-180 1932.5,-180"/>
+<text text-anchor="middle" x="1850.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">Der Weg zum Erebor</text>
+</a>
+</g>
+</g>
+<!-- OC17EBF&#45;&gt;OC17F5D -->
+<g id="edge87" class="edge">
+<title>OC17EBF-&gt;OC17F5D</title>
+<path fill="none" stroke="#000000" d="M1165.6628,-180.1137C1176.961,-187.1698 1190.8112,-194.4142 1204.5,-198 1261.8968,-213.0351 1679.8826,-207.1891 1738.5,-198 1757.4829,-195.0242 1777.6393,-189.3737 1795.5431,-183.4163"/>
+<polygon fill="#000000" stroke="#000000" points="1796.9136,-186.6464 1805.2362,-180.0901 1794.6415,-180.0254 1796.9136,-186.6464"/>
+</g>
+<!-- OC180EA -->
+<g id="node96" class="node">
+<title>OC180EA</title>
+<g id="a_node96"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC180EA" xlink:title="OC180EA&#10;Kettenreaktion Dillenburg (Der Weg zum Erebor)&#10;2024-08-13&#10;Virtual&#10;Available&#10;1 found">
+<path fill="#ec66cd" stroke="#000000" d="M2550.5,-180C2550.5,-180 2386.5,-180 2386.5,-180 2380.5,-180 2374.5,-174 2374.5,-168 2374.5,-168 2374.5,-156 2374.5,-156 2374.5,-150 2380.5,-144 2386.5,-144 2386.5,-144 2550.5,-144 2550.5,-144 2556.5,-144 2562.5,-150 2562.5,-156 2562.5,-156 2562.5,-168 2562.5,-168 2562.5,-174 2556.5,-180 2550.5,-180"/>
+<text text-anchor="middle" x="2468.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">Der Weg zum Erebor</text>
+</a>
+</g>
+</g>
+<!-- OC17EBF&#45;&gt;OC180EA -->
+<g id="edge92" class="edge">
+<title>OC17EBF-&gt;OC180EA</title>
+<path fill="none" stroke="#000000" d="M1165.6628,-180.1137C1176.961,-187.1698 1190.8112,-194.4142 1204.5,-198 1266.4111,-214.2177 2293.2722,-207.9119 2356.5,-198 2375.4829,-195.0242 2395.6393,-189.3737 2413.5431,-183.4163"/>
+<polygon fill="#000000" stroke="#000000" points="2414.9136,-186.6464 2423.2362,-180.0901 2412.6415,-180.0254 2414.9136,-186.6464"/>
+</g>
+<!-- OC1870A -->
+<g id="node101" class="node">
+<title>OC1870A</title>
+<g id="a_node101"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC1870A" xlink:title="OC1870A&#10;Kettenreaktion Wolfach (Der Weg zum Erebor)&#10;2025-07-31&#10;Virtual&#10;Available&#10;1 found">
+<path fill="#ec66cd" stroke="#000000" d="M1461.5,-108C1461.5,-108 1297.5,-108 1297.5,-108 1291.5,-108 1285.5,-102 1285.5,-96 1285.5,-96 1285.5,-84 1285.5,-84 1285.5,-78 1291.5,-72 1297.5,-72 1297.5,-72 1461.5,-72 1461.5,-72 1467.5,-72 1473.5,-78 1473.5,-84 1473.5,-84 1473.5,-96 1473.5,-96 1473.5,-102 1467.5,-108 1461.5,-108"/>
+<text text-anchor="middle" x="1379.5" y="-85" font-family="Times,serif" font-size="20.00" fill="#000000">Der Weg zum Erebor</text>
+</a>
+</g>
+</g>
+<!-- OC17EBF&#45;&gt;OC1870A -->
+<g id="edge97" class="edge">
+<title>OC17EBF-&gt;OC1870A</title>
+<path fill="none" stroke="#000000" d="M1186.6805,-146.7721C1189.662,-145.8243 1192.6213,-144.8932 1195.5,-144 1231.9638,-132.6855 1272.6825,-120.6716 1306.5268,-110.8555"/>
+<polygon fill="#000000" stroke="#000000" points="1307.7051,-114.1581 1316.3376,-108.0156 1305.7588,-107.4342 1307.7051,-114.1581"/>
+</g>
+<!-- OC19040 -->
+<g id="node113" class="node">
+<title>OC19040</title>
+<g id="a_node113"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC19040" xlink:title="OC19040&#10;Kettenreaktion Weimar (Der Weg zum Erebor)&#10;2026-06-29&#10;Virtual&#10;Available&#10;1 found">
+<path fill="#ec66cd" stroke="#000000" d="M1011.5,-36C1011.5,-36 847.5,-36 847.5,-36 841.5,-36 835.5,-30 835.5,-24 835.5,-24 835.5,-12 835.5,-12 835.5,-6 841.5,0 847.5,0 847.5,0 1011.5,0 1011.5,0 1017.5,0 1023.5,-6 1023.5,-12 1023.5,-12 1023.5,-24 1023.5,-24 1023.5,-30 1017.5,-36 1011.5,-36"/>
+<text text-anchor="middle" x="929.5" y="-13" font-family="Times,serif" font-size="20.00" fill="#000000">Der Weg zum Erebor</text>
+</a>
+</g>
+</g>
+<!-- OC17EBF&#45;&gt;OC19040 -->
+<g id="edge109" class="edge">
+<title>OC17EBF-&gt;OC19040</title>
+<path fill="none" stroke="#000000" d="M1113.7767,-143.7623C1075.8851,-117.9026 1006.4947,-70.5461 964.5248,-41.9032"/>
+<polygon fill="#000000" stroke="#000000" points="966.2391,-38.8357 956.0063,-36.0896 962.2931,-44.6176 966.2391,-38.8357"/>
+</g>
+<!-- OC19156 -->
+<g id="node115" class="node">
+<title>OC19156</title>
+<g id="a_node115"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC19156" xlink:title="OC19156&#10;Kettenreaktion F&#248;lle Strand (Der Weg zum Erebor)&#10;2026-09-04&#10;Virtual&#10;Available&#10;0 founds">
+<path fill="#ec66cd" stroke="#000000" d="M1217.5,-36C1217.5,-36 1053.5,-36 1053.5,-36 1047.5,-36 1041.5,-30 1041.5,-24 1041.5,-24 1041.5,-12 1041.5,-12 1041.5,-6 1047.5,0 1053.5,0 1053.5,0 1217.5,0 1217.5,0 1223.5,0 1229.5,-6 1229.5,-12 1229.5,-12 1229.5,-24 1229.5,-24 1229.5,-30 1223.5,-36 1217.5,-36"/>
+<text text-anchor="middle" x="1135.5" y="-13" font-family="Times,serif" font-size="20.00" fill="#000000">Der Weg zum Erebor</text>
+</a>
+</g>
+</g>
+<!-- OC17EBF&#45;&gt;OC19156 -->
+<g id="edge111" class="edge">
+<title>OC17EBF-&gt;OC19156</title>
+<path fill="none" stroke="#000000" d="M1139.8667,-143.7623C1139.0139,-119.201 1137.4878,-75.2474 1136.4845,-46.3541"/>
+<polygon fill="#000000" stroke="#000000" points="1139.9731,-45.9621 1136.1281,-36.0896 1132.9773,-46.2051 1139.9731,-45.9621"/>
+</g>
+<!-- OC19157 -->
+<g id="node116" class="node">
+<title>OC19157</title>
+<g id="a_node116"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC19157" xlink:title="OC19157&#10;Kettenreaktion Kal&#248; Slotsruin (Der Weg zum Erebor)&#10;2026-09-04&#10;Virtual&#10;Available&#10;0 founds">
+<path fill="#ec66cd" stroke="#000000" d="M1423.5,-36C1423.5,-36 1259.5,-36 1259.5,-36 1253.5,-36 1247.5,-30 1247.5,-24 1247.5,-24 1247.5,-12 1247.5,-12 1247.5,-6 1253.5,0 1259.5,0 1259.5,0 1423.5,0 1423.5,0 1429.5,0 1435.5,-6 1435.5,-12 1435.5,-12 1435.5,-24 1435.5,-24 1435.5,-30 1429.5,-36 1423.5,-36"/>
+<text text-anchor="middle" x="1341.5" y="-13" font-family="Times,serif" font-size="20.00" fill="#000000">Der Weg zum Erebor</text>
+</a>
+</g>
+</g>
+<!-- OC17EBF&#45;&gt;OC19157 -->
+<g id="edge112" class="edge">
+<title>OC17EBF-&gt;OC19157</title>
+<path fill="none" stroke="#000000" d="M1165.9568,-143.7623C1201.977,-117.9567 1267.8779,-70.7442 1307.8839,-42.0832"/>
+<polygon fill="#000000" stroke="#000000" points="1310.1591,-44.7587 1316.2499,-36.0896 1306.0824,-39.0683 1310.1591,-44.7587"/>
+</g>
+<!-- OC17ED9 -->
+<g id="node76" class="node">
+<title>OC17ED9</title>
+<g id="a_node76"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17ED9" xlink:title="OC17ED9&#10;Kettenreaktion (Flopp)&#10;2024-04-07&#10;Virtual&#10;Available&#10;2 founds">
+<path fill="#ec66cd" stroke="#000000" d="M3022.5,-180C3022.5,-180 2984.5,-180 2984.5,-180 2978.5,-180 2972.5,-174 2972.5,-168 2972.5,-168 2972.5,-156 2972.5,-156 2972.5,-150 2978.5,-144 2984.5,-144 2984.5,-144 3022.5,-144 3022.5,-144 3028.5,-144 3034.5,-150 3034.5,-156 3034.5,-156 3034.5,-168 3034.5,-168 3034.5,-174 3028.5,-180 3022.5,-180"/>
+<text text-anchor="middle" x="3003.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">Flopp</text>
+</a>
+</g>
+</g>
+<!-- OC17EC0&#45;&gt;OC17ED9 -->
+<g id="edge72" class="edge">
+<title>OC17EC0-&gt;OC17ED9</title>
+<path fill="none" stroke="#000000" d="M2954.7734,-162C2957.2359,-162 2959.6984,-162 2962.1609,-162"/>
+<polygon fill="#000000" stroke="#000000" points="2962.2846,-165.5001 2972.2845,-162 2962.2845,-158.5001 2962.2846,-165.5001"/>
+</g>
+<!-- OC17F59 -->
+<g id="node88" class="node">
+<title>OC17F59</title>
+<g id="a_node88"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17F59" xlink:title="OC17F59&#10;Kettenreaktion (Etoile)&#10;2024-05-08&#10;Virtual&#10;Available&#10;4 founds">
+<path fill="#ec66cd" stroke="#000000" d="M3104,-180C3104,-180 3065,-180 3065,-180 3059,-180 3053,-174 3053,-168 3053,-168 3053,-156 3053,-156 3053,-150 3059,-144 3065,-144 3065,-144 3104,-144 3104,-144 3110,-144 3116,-150 3116,-156 3116,-156 3116,-168 3116,-168 3116,-174 3110,-180 3104,-180"/>
+<text text-anchor="middle" x="3084.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">Etoile</text>
+</a>
+</g>
+</g>
+<!-- OC17EC0&#45;&gt;OC17F59 -->
+<g id="edge84" class="edge">
+<title>OC17EC0-&gt;OC17F59</title>
+<path fill="none" stroke="#000000" d="M2911.0321,-180.0342C2943.1326,-194.8838 2992.7158,-211.4774 3034.5,-198 3042.3736,-195.4604 3050.0536,-191.1693 3056.9382,-186.4169"/>
+<polygon fill="#000000" stroke="#000000" points="3059.2757,-189.0393 3065.188,-180.2475 3055.0835,-183.4334 3059.2757,-189.0393"/>
+</g>
+<!-- OC17FD5 -->
+<g id="node94" class="node">
+<title>OC17FD5</title>
+<g id="a_node94"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17FD5" xlink:title="OC17FD5&#10;Kettenreaktion (Isib&#228;r)&#10;2024-05-28&#10;Traditional&#10;Available&#10;4 founds">
+<path fill="#469b37" stroke="#000000" d="M2630.5,-180C2630.5,-180 2592.5,-180 2592.5,-180 2586.5,-180 2580.5,-174 2580.5,-168 2580.5,-168 2580.5,-156 2580.5,-156 2580.5,-150 2586.5,-144 2592.5,-144 2592.5,-144 2630.5,-144 2630.5,-144 2636.5,-144 2642.5,-150 2642.5,-156 2642.5,-156 2642.5,-168 2642.5,-168 2642.5,-174 2636.5,-180 2630.5,-180"/>
+<text text-anchor="middle" x="2611.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">Isib&#228;r</text>
+</a>
+</g>
+</g>
+<!-- OC17EC3&#45;&gt;OC17FD5 -->
+<g id="edge90" class="edge">
+<title>OC17EC3-&gt;OC17FD5</title>
+<path fill="none" stroke="#000000" d="M1689.7638,-180.0901C1709.8551,-187.1892 1734.0018,-194.4731 1756.5,-198 1844.975,-211.8698 2477.4014,-225.9004 2562.5,-198 2570.2581,-195.4564 2577.8011,-191.1638 2584.5508,-186.4111"/>
+<polygon fill="#000000" stroke="#000000" points="2586.8073,-189.0917 2592.6325,-180.242 2582.56,-183.5275 2586.8073,-189.0917"/>
+</g>
+<!-- OC180EF -->
+<g id="node97" class="node">
+<title>OC180EF</title>
+<g id="a_node97"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC180EF" xlink:title="OC180EF&#10;Kettenreaktion (Rural Mural)&#10;2024-08-19&#10;Traditional&#10;Available&#10;4 founds">
+<path fill="#469b37" stroke="#000000" d="M654,-180C654,-180 619,-180 619,-180 613,-180 607,-174 607,-168 607,-168 607,-156 607,-156 607,-150 613,-144 619,-144 619,-144 654,-144 654,-144 660,-144 666,-150 666,-156 666,-156 666,-168 666,-168 666,-174 660,-180 654,-180"/>
+<text text-anchor="middle" x="636.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">olli-v</text>
+</a>
+</g>
+</g>
+<!-- OC17EE2&#45;&gt;OC180EF -->
+<g id="edge93" class="edge">
+<title>OC17EE2-&gt;OC180EF</title>
+<path fill="none" stroke="#000000" d="M589.332,-162C591.7676,-162 594.2031,-162 596.6387,-162"/>
+<polygon fill="#000000" stroke="#000000" points="596.6516,-165.5001 606.6515,-162 596.6515,-158.5001 596.6516,-165.5001"/>
+</g>
+<!-- OC1905A -->
+<g id="node114" class="node">
+<title>OC1905A</title>
+<g id="a_node114"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC1905A" xlink:title="OC1905A&#10;Kettenreaktion (G&#252;lleM&#252;hle2018)&#10;2026-07-23&#10;Traditional&#10;Available&#10;0 founds">
+<path fill="#469b37" stroke="#000000" d="M2794,-36C2794,-36 2649,-36 2649,-36 2643,-36 2637,-30 2637,-24 2637,-24 2637,-12 2637,-12 2637,-6 2643,0 2649,0 2649,0 2794,0 2794,0 2800,0 2806,-6 2806,-12 2806,-12 2806,-24 2806,-24 2806,-30 2800,-36 2794,-36"/>
+<text text-anchor="middle" x="2721.5" y="-13" font-family="Times,serif" font-size="20.00" fill="#000000">GuelleMuehle2018</text>
+</a>
+</g>
+</g>
+<!-- OC17F1A&#45;&gt;OC1905A -->
+<g id="edge110" class="edge">
+<title>OC17F1A-&gt;OC1905A</title>
+<path fill="none" stroke="#000000" d="M2721.5,-143.7623C2721.5,-119.201 2721.5,-75.2474 2721.5,-46.3541"/>
+<polygon fill="#000000" stroke="#000000" points="2725.0001,-46.0896 2721.5,-36.0896 2718.0001,-46.0897 2725.0001,-46.0896"/>
+</g>
+<!-- OC17F5B -->
+<g id="node90" class="node">
+<title>OC17F5B</title>
+<g id="a_node90"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC17F5B" xlink:title="OC17F5B&#10;Kettenreaktion &#160;[geloggte yvi] &#160;Gradierwerk&#10;2024-05-09&#10;Virtual&#10;Available&#10;3 founds">
+<path fill="#ec66cd" stroke="#000000" d="M3479.5,-180C3479.5,-180 3389.5,-180 3389.5,-180 3383.5,-180 3377.5,-174 3377.5,-168 3377.5,-168 3377.5,-156 3377.5,-156 3377.5,-150 3383.5,-144 3389.5,-144 3389.5,-144 3479.5,-144 3479.5,-144 3485.5,-144 3491.5,-150 3491.5,-156 3491.5,-156 3491.5,-168 3491.5,-168 3491.5,-174 3485.5,-180 3479.5,-180"/>
+<text text-anchor="middle" x="3434.5" y="-157" font-family="Times,serif" font-size="20.00" fill="#000000">geloggte yvi</text>
+</a>
+</g>
+</g>
+<!-- OC17F45&#45;&gt;OC17F5B -->
+<g id="edge86" class="edge">
+<title>OC17F45-&gt;OC17F5B</title>
+<path fill="none" stroke="#000000" d="M3359.2656,-162C3361.9228,-162 3364.58,-162 3367.2372,-162"/>
+<polygon fill="#000000" stroke="#000000" points="3367.4865,-165.5001 3377.4865,-162 3367.4864,-158.5001 3367.4865,-165.5001"/>
+</g>
+<!-- 2026 -->
+<g id="node106" class="node">
+<title>2026</title>
+<text text-anchor="middle" x="32.5" y="-11.8" font-family="Times,serif" font-size="24.00" fill="#000000">2026</text>
+</g>
+<!-- 2025&#45;&gt;2026 -->
+<g id="edge103" class="edge">
+<title>2025-&gt;2026</title>
+<path fill="none" stroke="#000000" d="M32.5,-71.8314C32.5,-61 32.5,-47.2876 32.5,-36.4133"/>
+</g>
+<!-- OC1867B&#45;&gt;OC1893D -->
+<g id="edge102" class="edge">
+<title>OC1867B-&gt;OC1893D</title>
+<path fill="none" stroke="#000000" d="M3661.6928,-105.0203C3664.6625,-106.0592 3667.6224,-107.064 3670.5,-108 3782.1189,-144.3045 3849.6567,-116.2393 3911.5,-216 3937.6247,-258.1423 3937.249,-318.093 3934.1711,-352.9941"/>
+<polygon fill="#000000" stroke="#000000" points="3930.686,-352.6708 3933.1555,-362.9738 3937.65,-353.3796 3930.686,-352.6708"/>
+</g>
+<!-- OC18816 -->
+<g id="node102" class="node">
+<title>OC18816</title>
+<g id="a_node102"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC18816" xlink:title="OC18816&#10;Kettenreaktion &#160;( JG24)&#10;2025-09-19&#10;Traditional&#10;Available&#10;4 founds">
+<path fill="#469b37" stroke="#000000" d="M4028.5,-108C4028.5,-108 3994.5,-108 3994.5,-108 3988.5,-108 3982.5,-102 3982.5,-96 3982.5,-96 3982.5,-84 3982.5,-84 3982.5,-78 3988.5,-72 3994.5,-72 3994.5,-72 4028.5,-72 4028.5,-72 4034.5,-72 4040.5,-78 4040.5,-84 4040.5,-84 4040.5,-96 4040.5,-96 4040.5,-102 4034.5,-108 4028.5,-108"/>
+<text text-anchor="middle" x="4011.5" y="-85" font-family="Times,serif" font-size="20.00" fill="#000000">JG24</text>
+</a>
+</g>
+</g>
+<!-- OC1867B&#45;&gt;OC18816 -->
+<g id="edge98" class="edge">
+<title>OC1867B-&gt;OC18816</title>
+<path fill="none" stroke="#000000" d="M3644.6332,-108.0894C3654.6465,-115.1412 3667.0202,-122.389 3679.5,-126 3740.1243,-143.5417 3903.6275,-145.9575 3963.5,-126 3971.1432,-123.4523 3978.5494,-119.158 3985.1641,-114.405"/>
+<polygon fill="#000000" stroke="#000000" points="3987.3427,-117.1446 3993.0778,-108.2362 3983.0391,-111.6237 3987.3427,-117.1446"/>
+</g>
+<!-- OC18821 -->
+<g id="node104" class="node">
+<title>OC18821</title>
+<g id="a_node104"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC18821" xlink:title="OC18821&#10;Kettenreaktion (fraggle_DE)&#10;2025-09-21&#10;Traditional&#10;Available&#10;5 founds">
+<path fill="#469b37" stroke="#000000" d="M3777,-108C3777,-108 3692,-108 3692,-108 3686,-108 3680,-102 3680,-96 3680,-96 3680,-84 3680,-84 3680,-78 3686,-72 3692,-72 3692,-72 3777,-72 3777,-72 3783,-72 3789,-78 3789,-84 3789,-84 3789,-96 3789,-96 3789,-102 3783,-108 3777,-108"/>
+<text text-anchor="middle" x="3734.5" y="-85" font-family="Times,serif" font-size="20.00" fill="#000000">fraggle_DE</text>
+</a>
+</g>
+</g>
+<!-- OC1867B&#45;&gt;OC18821 -->
+<g id="edge100" class="edge">
+<title>OC1867B-&gt;OC18821</title>
+<path fill="none" stroke="#000000" d="M3661.875,-90C3664.4814,-90 3667.0878,-90 3669.6942,-90"/>
+<polygon fill="#000000" stroke="#000000" points="3669.7476,-93.5001 3679.7476,-90 3669.7475,-86.5001 3669.7476,-93.5001"/>
+</g>
+<!-- OC188D3 -->
+<g id="node105" class="node">
+<title>OC188D3</title>
+<g id="a_node105"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC188D3" xlink:title="OC188D3&#10;Kettenreaktion (Gross-mummrich)&#10;2025-10-21&#10;Multi&#10;Available&#10;2 founds">
+<path fill="#f48839" stroke="#000000" d="M3952,-108C3952,-108 3819,-108 3819,-108 3813,-108 3807,-102 3807,-96 3807,-96 3807,-84 3807,-84 3807,-78 3813,-72 3819,-72 3819,-72 3952,-72 3952,-72 3958,-72 3964,-78 3964,-84 3964,-84 3964,-96 3964,-96 3964,-102 3958,-108 3952,-108"/>
+<text text-anchor="middle" x="3885.5" y="-85" font-family="Times,serif" font-size="20.00" fill="#000000">Gross-mummrich</text>
+</a>
+</g>
+</g>
+<!-- OC18821&#45;&gt;OC188D3 -->
+<g id="edge101" class="edge">
+<title>OC18821-&gt;OC188D3</title>
+<path fill="none" stroke="#000000" d="M3789.0605,-90C3791.5504,-90 3794.0403,-90 3796.5301,-90"/>
+<polygon fill="#000000" stroke="#000000" points="3796.7663,-93.5001 3806.7662,-90 3796.7662,-86.5001 3796.7663,-93.5001"/>
+</g>
+<!-- OC18BB7 -->
+<g id="node110" class="node">
+<title>OC18BB7</title>
+<g id="a_node110"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC18BB7" xlink:title="OC18BB7&#10;Kettenreaktion (by Lakritzschn&#228;uzchen)&#10;2026-03-10&#10;Traditional&#10;Available&#10;3 founds">
+<path fill="#469b37" stroke="#000000" d="M3635,-36C3635,-36 3484,-36 3484,-36 3478,-36 3472,-30 3472,-24 3472,-24 3472,-12 3472,-12 3472,-6 3478,0 3484,0 3484,0 3635,0 3635,0 3641,0 3647,-6 3647,-12 3647,-12 3647,-24 3647,-24 3647,-30 3641,-36 3635,-36"/>
+<text text-anchor="middle" x="3559.5" y="-13" font-family="Times,serif" font-size="20.00" fill="#000000">Lakritzschn&#228;uzchen</text>
+</a>
+</g>
+</g>
+<!-- OC18821&#45;&gt;OC18BB7 -->
+<g id="edge106" class="edge">
+<title>OC18821-&gt;OC18BB7</title>
+<path fill="none" stroke="#000000" d="M3690.3401,-71.8314C3666.7268,-62.1162 3637.4798,-50.0831 3612.63,-39.8592"/>
+<polygon fill="#000000" stroke="#000000" points="3613.9219,-36.6061 3603.3423,-36.038 3611.2585,-43.0797 3613.9219,-36.6061"/>
+</g>
+<!-- OC19297 -->
+<g id="node118" class="node">
+<title>OC19297</title>
+<g id="a_node118"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC19297" xlink:title="OC19297&#10;Kettenreaktion (GaswerkAugsburg) Saarschleife Cloef&#10;2026-12-02&#10;Virtual&#10;Available&#10;0 founds">
+<path fill="#ec66cd" stroke="#000000" d="M3817.5,-36C3817.5,-36 3677.5,-36 3677.5,-36 3671.5,-36 3665.5,-30 3665.5,-24 3665.5,-24 3665.5,-12 3665.5,-12 3665.5,-6 3671.5,0 3677.5,0 3677.5,0 3817.5,0 3817.5,0 3823.5,0 3829.5,-6 3829.5,-12 3829.5,-12 3829.5,-24 3829.5,-24 3829.5,-30 3823.5,-36 3817.5,-36"/>
+<text text-anchor="middle" x="3747.5" y="-13" font-family="Times,serif" font-size="20.00" fill="#000000">GaswerkAugsburg</text>
+</a>
+</g>
+</g>
+<!-- OC18821&#45;&gt;OC19297 -->
+<g id="edge114" class="edge">
+<title>OC18821-&gt;OC19297</title>
+<path fill="none" stroke="#000000" d="M3737.7804,-71.8314C3739.1708,-64.131 3740.8241,-54.9743 3742.3692,-46.4166"/>
+<polygon fill="#000000" stroke="#000000" points="3745.8428,-46.8761 3744.1754,-36.4133 3738.9542,-45.6322 3745.8428,-46.8761"/>
+</g>
+<!-- OC18BD8 -->
+<g id="node111" class="node">
+<title>OC18BD8</title>
+<g id="a_node111"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC18BD8" xlink:title="OC18BD8&#10;Kettenreaktion (wolle1964)&#10;2026-03-16&#10;Traditional&#10;Available&#10;3 founds">
+<path fill="#469b37" stroke="#000000" d="M3935,-36C3935,-36 3860,-36 3860,-36 3854,-36 3848,-30 3848,-24 3848,-24 3848,-12 3848,-12 3848,-6 3854,0 3860,0 3860,0 3935,0 3935,0 3941,0 3947,-6 3947,-12 3947,-12 3947,-24 3947,-24 3947,-30 3941,-36 3935,-36"/>
+<text text-anchor="middle" x="3897.5" y="-13" font-family="Times,serif" font-size="20.00" fill="#000000">wolle1964</text>
+</a>
+</g>
+</g>
+<!-- OC188D3&#45;&gt;OC18BD8 -->
+<g id="edge107" class="edge">
+<title>OC188D3-&gt;OC18BD8</title>
+<path fill="none" stroke="#000000" d="M3888.5281,-71.8314C3889.8115,-64.131 3891.3376,-54.9743 3892.7639,-46.4166"/>
+<polygon fill="#000000" stroke="#000000" points="3896.2394,-46.8526 3894.4311,-36.4133 3889.3347,-45.7018 3896.2394,-46.8526"/>
+</g>
+<!-- OC18B61 -->
+<g id="node108" class="node">
+<title>OC18B61</title>
+<g id="a_node108"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC18B61" xlink:title="OC18B61&#10;Kettenreaktion (Hummel_4)&#10;2026-03-01&#10;Traditional&#10;Available&#10;5 founds">
+<path fill="#469b37" stroke="#000000" d="M4354.5,-36C4354.5,-36 4272.5,-36 4272.5,-36 4266.5,-36 4260.5,-30 4260.5,-24 4260.5,-24 4260.5,-12 4260.5,-12 4260.5,-6 4266.5,0 4272.5,0 4272.5,0 4354.5,0 4354.5,0 4360.5,0 4366.5,-6 4366.5,-12 4366.5,-12 4366.5,-24 4366.5,-24 4366.5,-30 4360.5,-36 4354.5,-36"/>
+<text text-anchor="middle" x="4313.5" y="-13" font-family="Times,serif" font-size="20.00" fill="#000000">Hummel_4</text>
+</a>
+</g>
+</g>
+<!-- OC18BB4 -->
+<g id="node109" class="node">
+<title>OC18BB4</title>
+<g id="a_node109"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC18BB4" xlink:title="OC18BB4&#10;Kettenreaktion (MoWoWing)&#10;2026-03-11&#10;Multi&#10;Available&#10;3 founds">
+<path fill="#f48839" stroke="#000000" d="M4596.5,-36C4596.5,-36 4504.5,-36 4504.5,-36 4498.5,-36 4492.5,-30 4492.5,-24 4492.5,-24 4492.5,-12 4492.5,-12 4492.5,-6 4498.5,0 4504.5,0 4504.5,0 4596.5,0 4596.5,0 4602.5,0 4608.5,-6 4608.5,-12 4608.5,-12 4608.5,-24 4608.5,-24 4608.5,-30 4602.5,-36 4596.5,-36"/>
+<text text-anchor="middle" x="4550.5" y="-13" font-family="Times,serif" font-size="20.00" fill="#000000">MoWoWing</text>
+</a>
+</g>
+</g>
+<!-- OC18B61&#45;&gt;OC18BB4 -->
+<g id="edge105" class="edge">
+<title>OC18B61-&gt;OC18BB4</title>
+<path fill="none" stroke="#000000" d="M4341.6707,-36.1323C4354.2499,-43.1917 4369.5797,-50.4335 4384.5,-54 4423.404,-63.2994 4435.4745,-62.7755 4474.5,-54 4486.8524,-51.2224 4499.557,-46.1956 4510.9578,-40.7622"/>
+<polygon fill="#000000" stroke="#000000" points="4512.8141,-43.7472 4520.1915,-36.143 4509.6822,-37.4869 4512.8141,-43.7472"/>
+</g>
+<!-- OC192A0 -->
+<g id="node119" class="node">
+<title>OC192A0</title>
+<g id="a_node119"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC192A0" xlink:title="OC192A0&#10;Kettenreaktion (Pferseeer)&#10;2026-12-11&#10;Traditional&#10;Available&#10;0 founds">
+<path fill="#469b37" stroke="#000000" d="M4462.5,-36C4462.5,-36 4396.5,-36 4396.5,-36 4390.5,-36 4384.5,-30 4384.5,-24 4384.5,-24 4384.5,-12 4384.5,-12 4384.5,-6 4390.5,0 4396.5,0 4396.5,0 4462.5,0 4462.5,0 4468.5,0 4474.5,-6 4474.5,-12 4474.5,-12 4474.5,-24 4474.5,-24 4474.5,-30 4468.5,-36 4462.5,-36"/>
+<text text-anchor="middle" x="4429.5" y="-13" font-family="Times,serif" font-size="20.00" fill="#000000">pferseeer</text>
+</a>
+</g>
+</g>
+<!-- OC18B61&#45;&gt;OC192A0 -->
+<g id="edge115" class="edge">
+<title>OC18B61-&gt;OC192A0</title>
+<path fill="none" stroke="#000000" d="M4366.5156,-18C4369.0067,-18 4371.4978,-18 4373.9889,-18"/>
+<polygon fill="#000000" stroke="#000000" points="4374.23,-21.5001 4384.23,-18 4374.2299,-14.5001 4374.23,-21.5001"/>
+</g>
+</g>
+<g transform="translate(4328, 0) scale(1 1) "><g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 699.2792)">
+<title>cluster_legend_outer</title>
+<polygon fill="#ffffff" stroke="transparent" points="-4,4 -4,-699.2792 289,-699.2792 289,4 -4,4"/>
+<g id="clust1" class="cluster">
+<title>cluster_legend_inner</title>
+<path fill="none" stroke="#000000" d="M20,-8C20,-8 265,-8 265,-8 271,-8 277,-14 277,-20 277,-20 277,-675.2792 277,-675.2792 277,-681.2792 271,-687.2792 265,-687.2792 265,-687.2792 20,-687.2792 20,-687.2792 14,-687.2792 8,-681.2792 8,-675.2792 8,-675.2792 8,-20 8,-20 8,-14 14,-8 20,-8"/>
+</g>
+<!-- Legend -->
+<!-- Start -->
+<g id="node2" class="node">
+<title>Start</title>
+<g id="a_node2"><a xlink:href="https://www.opencaching.de/viewcache.php?wp=OC423D" xlink:title="Start">
+<path fill="#ffffff" stroke="#000000" d="M198.361,-613.7284C198.361,-613.7284 162.139,-594.83 162.139,-594.83 156.8195,-592.0546 156.8195,-586.5038 162.139,-583.7284 162.139,-583.7284 198.361,-564.83 198.361,-564.83 203.6805,-562.0546 214.3195,-562.0546 219.639,-564.83 219.639,-564.83 255.861,-583.7284 255.861,-583.7284 261.1805,-586.5038 261.1805,-592.0546 255.861,-594.83 255.861,-594.83 219.639,-613.7284 219.639,-613.7284 214.3195,-616.5038 203.6805,-616.5038 198.361,-613.7284"/>
+<text text-anchor="middle" x="209" y="-584.2792" font-family="Times,serif" font-size="20.00" fill="#000000">Start</text>
+</a>
+</g>
+</g>
+<!-- Legend&#45;&gt;Start -->
+<!-- Archived -->
+<g id="node3" class="node">
+<title>Archived</title>
+<path fill="#ffffff" stroke="#ff0000" stroke-width="5" d="M254.5,-537.2792C254.5,-537.2792 163.5,-537.2792 163.5,-537.2792 157.5,-537.2792 151.5,-531.2792 151.5,-525.2792 151.5,-525.2792 151.5,-513.2792 151.5,-513.2792 151.5,-507.2792 157.5,-501.2792 163.5,-501.2792 163.5,-501.2792 254.5,-501.2792 254.5,-501.2792 260.5,-501.2792 266.5,-507.2792 266.5,-513.2792 266.5,-513.2792 266.5,-525.2792 266.5,-525.2792 266.5,-531.2792 260.5,-537.2792 254.5,-537.2792"/>
+<text text-anchor="middle" x="209" y="-514.2792" font-family="Times,serif" font-size="20.00" fill="#000000">Archived</text>
+</g>
+<!-- Start&#45;&gt;Archived -->
+<!-- Unavailable -->
+<g id="node4" class="node">
+<title>Unavailable</title>
+<path fill="#ffffff" stroke="#ffa500" stroke-width="5" d="M254.5,-476.066C254.5,-476.066 163.5,-476.066 163.5,-476.066 157.5,-476.066 151.5,-470.066 151.5,-464.066 151.5,-464.066 151.5,-452.066 151.5,-452.066 151.5,-446.066 157.5,-440.066 163.5,-440.066 163.5,-440.066 254.5,-440.066 254.5,-440.066 260.5,-440.066 266.5,-446.066 266.5,-452.066 266.5,-452.066 266.5,-464.066 266.5,-464.066 266.5,-470.066 260.5,-476.066 254.5,-476.066"/>
+<text text-anchor="middle" x="209" y="-453.066" font-family="Times,serif" font-size="20.00" fill="#000000">Unavailable</text>
+</g>
+<!-- Archived&#45;&gt;Unavailable -->
+<!-- Traditional -->
+<g id="node5" class="node">
+<title>Traditional</title>
+<g id="a_node5"><a xlink:href="https://www.opencaching.de/articles.php?page=cacheinfo" xlink:title="Traditional">
+<path fill="#469b37" stroke="#000000" d="M254.5,-414.8528C254.5,-414.8528 163.5,-414.8528 163.5,-414.8528 157.5,-414.8528 151.5,-408.8528 151.5,-402.8528 151.5,-402.8528 151.5,-390.8528 151.5,-390.8528 151.5,-384.8528 157.5,-378.8528 163.5,-378.8528 163.5,-378.8528 254.5,-378.8528 254.5,-378.8528 260.5,-378.8528 266.5,-384.8528 266.5,-390.8528 266.5,-390.8528 266.5,-402.8528 266.5,-402.8528 266.5,-408.8528 260.5,-414.8528 254.5,-414.8528"/>
+<text text-anchor="middle" x="209" y="-391.8528" font-family="Times,serif" font-size="20.00" fill="#000000">Traditional</text>
+</a>
+</g>
+</g>
+<!-- Unavailable&#45;&gt;Traditional -->
+<!-- Multi -->
+<g id="node6" class="node">
+<title>Multi</title>
+<g id="a_node6"><a xlink:href="https://www.opencaching.de/articles.php?page=cacheinfo" xlink:title="Multi">
+<path fill="#f48839" stroke="#000000" d="M254.5,-356.8528C254.5,-356.8528 163.5,-356.8528 163.5,-356.8528 157.5,-356.8528 151.5,-350.8528 151.5,-344.8528 151.5,-344.8528 151.5,-332.8528 151.5,-332.8528 151.5,-326.8528 157.5,-320.8528 163.5,-320.8528 163.5,-320.8528 254.5,-320.8528 254.5,-320.8528 260.5,-320.8528 266.5,-326.8528 266.5,-332.8528 266.5,-332.8528 266.5,-344.8528 266.5,-344.8528 266.5,-350.8528 260.5,-356.8528 254.5,-356.8528"/>
+<text text-anchor="middle" x="209" y="-333.8528" font-family="Times,serif" font-size="20.00" fill="#000000">Multi</text>
+</a>
+</g>
+</g>
+<!-- Traditional&#45;&gt;Multi -->
+<!-- Mystery -->
+<g id="node7" class="node">
+<title>Mystery</title>
+<g id="a_node7"><a xlink:href="https://www.opencaching.de/articles.php?page=cacheinfo" xlink:title="Mystery">
+<path fill="#2a8fd2" stroke="#000000" d="M254.5,-298.8528C254.5,-298.8528 163.5,-298.8528 163.5,-298.8528 157.5,-298.8528 151.5,-292.8528 151.5,-286.8528 151.5,-286.8528 151.5,-274.8528 151.5,-274.8528 151.5,-268.8528 157.5,-262.8528 163.5,-262.8528 163.5,-262.8528 254.5,-262.8528 254.5,-262.8528 260.5,-262.8528 266.5,-268.8528 266.5,-274.8528 266.5,-274.8528 266.5,-286.8528 266.5,-286.8528 266.5,-292.8528 260.5,-298.8528 254.5,-298.8528"/>
+<text text-anchor="middle" x="209" y="-275.8528" font-family="Times,serif" font-size="20.00" fill="#000000">Mystery</text>
+</a>
+</g>
+</g>
+<!-- Multi&#45;&gt;Mystery -->
+<!-- Other -->
+<g id="node8" class="node">
+<title>Other</title>
+<g id="a_node8"><a xlink:href="https://www.opencaching.de/articles.php?page=cacheinfo" xlink:title="Other">
+<path fill="#30a4a8" stroke="#000000" d="M254.5,-237.6396C254.5,-237.6396 163.5,-237.6396 163.5,-237.6396 157.5,-237.6396 151.5,-231.6396 151.5,-225.6396 151.5,-225.6396 151.5,-213.6396 151.5,-213.6396 151.5,-207.6396 157.5,-201.6396 163.5,-201.6396 163.5,-201.6396 254.5,-201.6396 254.5,-201.6396 260.5,-201.6396 266.5,-207.6396 266.5,-213.6396 266.5,-213.6396 266.5,-225.6396 266.5,-225.6396 266.5,-231.6396 260.5,-237.6396 254.5,-237.6396"/>
+<text text-anchor="middle" x="209" y="-214.6396" font-family="Times,serif" font-size="20.00" fill="#000000">Other</text>
+</a>
+</g>
+</g>
+<!-- Mystery&#45;&gt;Other -->
+<!-- Webcam -->
+<g id="node9" class="node">
+<title>Webcam</title>
+<g id="a_node9"><a xlink:href="https://www.opencaching.de/articles.php?page=cacheinfo" xlink:title="Webcam">
+<path fill="#a160d0" stroke="#000000" d="M254.5,-176.4264C254.5,-176.4264 163.5,-176.4264 163.5,-176.4264 157.5,-176.4264 151.5,-170.4264 151.5,-164.4264 151.5,-164.4264 151.5,-152.4264 151.5,-152.4264 151.5,-146.4264 157.5,-140.4264 163.5,-140.4264 163.5,-140.4264 254.5,-140.4264 254.5,-140.4264 260.5,-140.4264 266.5,-146.4264 266.5,-152.4264 266.5,-152.4264 266.5,-164.4264 266.5,-164.4264 266.5,-170.4264 260.5,-176.4264 254.5,-176.4264"/>
+<text text-anchor="middle" x="209" y="-153.4264" font-family="Times,serif" font-size="20.00" fill="#000000">Webcam</text>
+</a>
+</g>
+</g>
+<!-- Other&#45;&gt;Webcam -->
+<!-- Virtual -->
+<g id="node10" class="node">
+<title>Virtual</title>
+<g id="a_node10"><a xlink:href="https://www.opencaching.de/articles.php?page=cacheinfo" xlink:title="Virtual">
+<path fill="#ec66cd" stroke="#000000" d="M254.5,-118.4264C254.5,-118.4264 163.5,-118.4264 163.5,-118.4264 157.5,-118.4264 151.5,-112.4264 151.5,-106.4264 151.5,-106.4264 151.5,-94.4264 151.5,-94.4264 151.5,-88.4264 157.5,-82.4264 163.5,-82.4264 163.5,-82.4264 254.5,-82.4264 254.5,-82.4264 260.5,-82.4264 266.5,-88.4264 266.5,-94.4264 266.5,-94.4264 266.5,-106.4264 266.5,-106.4264 266.5,-112.4264 260.5,-118.4264 254.5,-118.4264"/>
+<text text-anchor="middle" x="209" y="-95.4264" font-family="Times,serif" font-size="20.00" fill="#000000">Virtual</text>
+</a>
+</g>
+</g>
+<!-- Webcam&#45;&gt;Virtual -->
+<!-- Safari -->
+<g id="node11" class="node">
+<title>Safari</title>
+<g id="a_node11"><a xlink:href="https://www.opencaching.de/articles.php?page=cacheinfo#attr61" xlink:title="Safari">
+<ellipse fill="#ec66cd" stroke="#000000" cx="209" cy="-39.2132" rx="57.5" ry="21.4286"/>
+<text text-anchor="middle" x="209" y="-34.2132" font-family="Times,serif" font-size="20.00" fill="#000000">Safari</text>
+</a>
+</g>
+</g>
+<!-- Virtual&#45;&gt;Safari -->
+<!-- top -->
+<!-- top&#45;&gt;Unavailable -->
+<!-- bottom -->
+<!-- top&#45;&gt;bottom -->
+</g>
+</g><g transform="translate(4344.75, 187.5) scale(1 1) "><g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 324)">
+<title>arrow</title>
+<polygon fill="#ffffff" stroke="transparent" points="-4,4 -4,-324 109.3968,-324 109.3968,4 -4,4"/>
+<!-- top -->
+<!-- bottom -->
+<!-- top&#45;&gt;bottom -->
+<g id="edge1" class="edge">
+<title>top-&gt;bottom</title>
+<path fill="none" stroke="#000000" d="M36.3968,-283.8025C36.3968,-235.6121 36.3968,-104.4126 36.3968,-46.3243"/>
+<polygon fill="#000000" stroke="#000000" points="39.8969,-46.0459 36.3968,-36.046 32.8969,-46.046 39.8969,-46.0459"/>
+<text text-anchor="middle" x="70.8968" y="-192.8" font-family="Times,serif" font-size="24.00" fill="#000000"> &#160;has</text>
+<text text-anchor="middle" x="70.8968" y="-166.8" font-family="Times,serif" font-size="24.00" fill="#000000"> &#160;been</text>
+<text text-anchor="middle" x="70.8968" y="-140.8" font-family="Times,serif" font-size="24.00" fill="#000000"> &#160;found</text>
+<text text-anchor="middle" x="70.8968" y="-114.8" font-family="Times,serif" font-size="24.00" fill="#000000"> &#160;&#160;by</text>
+</g>
+</g>
+</g><g transform="translate(4426.0, 22.0) scale(1 1) "><g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 40)">
+<title>title</title>
+<polygon fill="#ffffff" stroke="transparent" points="-4,4 -4,-40 93,-40 93,4 -4,4"/>
+<!-- Legend -->
+<g id="node1" class="node">
+<title>Legend</title>
+<text text-anchor="middle" x="44.5" y="-11.8" font-family="Times,serif" font-size="24.00" fill="#000000">Legend</text>
+</g>
+</g>
+</g><g transform="translate(4363.75, 640) scale(1 1) "><g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 46)">
+<title>date</title>
+<polygon fill="#ffffff" stroke="transparent" points="-4,4 -4,-46 91,-46 91,4 -4,4"/>
+<!-- date -->
+<g id="node1" class="node">
+<title>date</title>
+<text text-anchor="middle" x="43.5" y="-26" font-family="Times,serif" font-size="15.00" fill="#000000">status:</text>
+<text text-anchor="middle" x="43.5" y="-9" font-family="Times,serif" font-size="15.00" fill="#000000">2026-12-12</text>
+</g>
+</g>
+</g></svg>
