@@ -7,7 +7,7 @@ Script zur Erstellung von Kettenreaktions-SVG und -PDF basierend auf www.opencac
 ## Voraussetzungen
 1. Getestet wurde unter Linux (Lubuntu <= 22.04 notwendig. Ab 23.04 wurde die Paketverwaltung umgetellt), für das folgende Installationen notwendig sind:
 ```
-sudo apt install graphviz python3 librsvg2-bin python-pip
+sudo apt install graphviz python3 librsvg2-bin python3-pip
 python3 -m pip install setuptools
 python3 -m pip install wheel
 python3 -m pip install svgutils
